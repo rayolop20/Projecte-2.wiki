@@ -1,4 +1,4 @@
-This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic turn-based combat developed by Explosive RPG. [GDD of Blood War](https://github.com/rayolop20/Projecte-2/wiki/GDD-(Game-Design-Document))
+This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic turn-based combat developed by Explosive RPG. [Link to the GDD of Blood War](https://github.com/rayolop20/Projecte-2/wiki/GDD-(Game-Design-Document))
 
 ## Index
 

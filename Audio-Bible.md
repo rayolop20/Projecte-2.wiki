@@ -26,6 +26,7 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 [**Naming Conventions**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#naming-conventions)
 
+
 ## Audio Pillars
 
 ## Music

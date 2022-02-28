@@ -10,7 +10,7 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 **Pau Olmos**
 * Lead & Code
-* Github:
+* Github: [PauOlmos](https://github.com/PauOlmos)
 
 **Andreu Landa**
 * Code
@@ -18,19 +18,19 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 **Pol Maresch**
 * Code
-* Github:
+* Github: [rayolop20](https://github.com/rayolop20)
 
 **Alex Garcia**
 * Code
-* Github:
+* Github: [MaralGS](https://github.com/MaralGS)
 
 **Joan Damià**
 * Design
-* Github:
+* Github:[T4skar](https://github.com/T4skar)
 
 **Miguel Rodriguez**
 * Design
-* Github:
+* Github: 
 
 **Angel Consola**
 * UI & Art

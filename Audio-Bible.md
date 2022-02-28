@@ -1,51 +1,51 @@
 This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic turn-based combat developed by Explosive RPG. [GDD of Blood War](https://github.com/rayolop20/Projecte-2/wiki/GDD-(Game-Design-Document))
 
-# Index
+## Index
 
-* Audio Pillars
+**Audio Pillars**
 
-* Music
+**Music**
 
-*Style*
+* Style
 
-** Instrumentation
+* Instrumentation
 
-** Recording/Engineering Philosophy
+* Recording/Engineering Philosophy
 
-** Dynamic Range
+* Dynamic Range
 
-* Sound Effects
+**Sound Effects**
 
-** Ambience
+* Ambience
 
-** Sound Palette
+* Sound Palette
 
-** Dynamic Range
+* Dynamic Range
 
-* Technology
+**Technology**
 
-* Naming Conventions
+**Naming Conventions**
 
-# Audio Pillars
+## Audio Pillars
 
-# Music
+## Music
 
-## Style
+### Style
 
-## Instrumentation
+### Instrumentation
 
-## Recording/Engineering Philosophy
+### Recording/Engineering Philosophy
 
-## Dynamic Range
+### Dynamic Range
 
-# Sound Effects
+## Sound Effects
 
-## Ambience
+### Ambience
 
-## Sound Palette
+### Sound Palette
 
-## Dynamic Range
+### Dynamic Range
 
-# Technology
+## Technology
 
-# Naming Conventions
+## Naming Conventions

@@ -20,7 +20,7 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 [Art Bible]()
 
-[Audio Bible]()
+[Audio Bible](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible)
 
 [QA Workflow]()
 

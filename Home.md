@@ -8,34 +8,34 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 ## Team Members
 
-### Pau Olmos
+**Pau Olmos**
 * Lead & Code
 * Github:
 
-### Andreu Landa
+**Andreu Landa**
 * Code
 * Github: [Landama01](https://github.com/Landama01)
 
-### Pol Maresch
+**Pol Maresch**
 * Code
 * Github:
 
-### Alex Garcia
+**Alex Garcia**
 * Code
 * Github:
 
-### Joan Damià
+**Joan Damià**
 * Design
 * Github:
 
-### Miguel Rodriguez
+**Miguel Rodriguez**
 * Design
 * Github:
 
-### Angel Consola
+**Angel Consola**
 * UI & Art
 * Github:
 
-### Yunqian Ao
+**Yunqian Ao**
 * Q&A
 * Github:

@@ -2,26 +2,26 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 # Index
 
-[Audio Pillars]()
+# Audio Pillars
 
-[Music]()
+# Music
 
-Style
+* Style
 
-Instrumentation
+* Instrumentation
 
-Recording/Engineering Philosophy
+* Recording/Engineering Philosophy
 
-Dynamic Range
+* Dynamic Range
 
-[Sound Effects]()
+# Sound Effects
 
-Ambience
+* Ambience
 
-Sound Palette
+* Sound Palette
 
-Dynamic Range
+* Dynamic Range
 
-[Technology]()
+# Technology
 
-[Naming Conventions]()
+# Naming Conventions

@@ -4,27 +4,27 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 [**Audio Pillars**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#audio-pillars)
 
-**Music**
+[**Music**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#music)
 
-* Style
+[* Style](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#style)
 
-* Instrumentation
+[* Instrumentation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
-* Recording/Engineering Philosophy
+[* Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
-* Dynamic Range
+[* Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range)
 
-**Sound Effects**
+[**Sound Effects**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-effects)
 
-* Ambience
+[* Ambience](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#ambience)
 
-* Sound Palette
+[* Sound Palette](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-palette)
 
-* Dynamic Range
+[* Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
-**Technology**
+[**Technology**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
-**Naming Conventions**
+[**Naming Conventions**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#naming-conventions)
 
 ## Audio Pillars
 

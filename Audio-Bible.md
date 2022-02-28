@@ -6,21 +6,21 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 [**Music**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#music)
 
-[* Style](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#style)
+* [Style](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#style)
 
-[* Instrumentation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
+* [Instrumentation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
-[* Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
+* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
-[* Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range)
+* [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range)
 
 [**Sound Effects**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-effects)
 
-[* Ambience](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#ambience)
+* [Ambience](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#ambience)
 
-[* Sound Palette](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-palette)
+* [Sound Palette](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-palette)
 
-[* Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
+* [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
 [**Technology**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 

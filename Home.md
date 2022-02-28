@@ -6,6 +6,25 @@ Blood War is a 2D RPG Turn-Based videogame by Explosive RPG.
 
 We are a group of students from CITM and we have to make a 2D RPG for project II.
 
+## Index
+
+[Home](https://github.com/rayolop20/Projecte-2/wiki)
+
+[GDD](https://github.com/rayolop20/Projecte-2/wiki/GDD-(Game-Design-Document))
+
+[TDD]()
+
+[Production Plan]()
+
+[GUI Design Document]()
+
+[Art Bible]()
+
+[Audio Bible]()
+
+[QA Workflow]()
+
+
 ## Team Members
 
 **Pau Olmos**
@@ -39,3 +58,4 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 **Yunqian Ao**
 * Q&A
 * Github: [YunqianAo](https://github.com/YunqianAo)
+

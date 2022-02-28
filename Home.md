@@ -30,12 +30,12 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 **Miguel Rodriguez**
 * Design
-* Github: 
+* Github: [Bankaster](https://github.com/Bankaster)
 
 **Angel Consola**
 * UI & Art
-* Github:
+* Github: [DarkAvanger](https://github.com/DarkAvanger)
 
 **Yunqian Ao**
 * Q&A
-* Github:
+* Github: [YunqianAo](https://github.com/YunqianAo)

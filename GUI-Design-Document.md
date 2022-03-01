@@ -33,12 +33,14 @@ The menu consists on four simple buttons with text. Which are:
 * Credits, where the player can find all the information about the team
 * Exit Game, close and exit the application
 
+#### Main Menu Concept
+
 ### **HUD**
 
-
+#### HUD Concept
 
 ### **Pause Menu**
 
 
-
+#### Pause Menu Concept
 ### **Similar UI Styles/References**

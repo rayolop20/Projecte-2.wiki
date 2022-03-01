@@ -1,10 +1,10 @@
 ## **Index**
 
-[**Main Menu**]()
+[**Main Menu**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#main-menu)
 
-[**HUD**]()
+[**HUD**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#hud)
 
-[**Pause Menu**]()
+[**Pause Menu**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#pause-menu)
 
 [**Similar UI Styles/References**]()
 

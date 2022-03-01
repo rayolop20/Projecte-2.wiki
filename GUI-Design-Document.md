@@ -16,11 +16,22 @@ This document contains the entire explanation of Blood War user interface. The i
 
 ### **General Idea**
 
+The three main pillars that the UI will follow are:
 
+* Simple UI
+
+* Dark Style Art
+
+* Provide the needed information without overwhelming the player
 
 ### **Main Menu**
 
+The menu consists on four simple buttons with text. Which are:
 
+* Play, to start a new game or a previous save
+* Options, where the audio or video settings can be changed
+* Credits, where the player can find all the information about the team
+* Exit Game, close and exit the application
 
 ### **HUD**
 

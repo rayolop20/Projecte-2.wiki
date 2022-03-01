@@ -16,7 +16,7 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 [Production Plan]()
 
-[GUI Design Document]()
+[GUI Design Document](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document)
 
 [Art Bible](https://github.com/rayolop20/Projecte-2/wiki/Art-Bible)
 

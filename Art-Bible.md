@@ -1,4 +1,4 @@
-## Index:
+## Index
 
 [**Art Style**]()
 

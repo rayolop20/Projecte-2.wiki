@@ -6,6 +6,8 @@
 
 [**HUD**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#hud)
 
+[**Combat Menu**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#combat-menu)
+
 [**Pause Menu**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#pause-menu)
 
 [**Similar UI Styles/References**](https://github.com/rayolop20/Projecte-2/wiki/GUI-Design-Document#similar-ui-stylesreferences)
@@ -40,6 +42,10 @@ The menu consists on four simple buttons with text. Which are:
 ### **HUD**
 
 ### **HUD Concept**
+
+### **Combat Menu**
+
+### **Combat Menu Concept**
 
 ### **Pause Menu**
 

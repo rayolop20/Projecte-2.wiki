@@ -55,7 +55,7 @@ The menu consists on four simple buttons with text. Which are:
 
 ### **Pause Menu Diagram Flow**
 
-![Pause Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Diagram%20Flow.png)
+![Pause Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Diagram.png)
 
 ### **Pause Menu Concept**
 

@@ -48,3 +48,9 @@ The menu consists on four simple buttons with text. Which are:
 ### **Similar UI Styles/References**
 
 ### **Font**
+The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:
+The fonts that are going to be used may vary for the final version of the game. The initial fonts are:
+
+* [Bad boys](https://www.dafont.com/es/bad-boys.font)
+* [Arcade Classic](https://www.1001fonts.com/arcadeclassic-font.html)
+* [Bradley](https://www.dafont.com/es/bradley-gratis.font)

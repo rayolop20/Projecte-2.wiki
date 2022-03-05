@@ -37,11 +37,15 @@ The menu consists on four simple buttons with text. Which are:
 * Credits, where the player can find all the information about the team
 * Exit Game, close and exit the application
 
+We will create the buttons using simple geometric forms and the color palette that we have previously shown in the Art Bible, a menu that will be composed by a simple background containing the title of the game and the main characters with the four buttons mentioned above.
+
 ### **Main Menu Diagram Flow**
 
 ![Main Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Diagram%20Flow.png)
 
 ### **Main Menu Concept**
+
+
 
 ### **HUD**
 

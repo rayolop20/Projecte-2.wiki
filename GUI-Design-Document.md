@@ -91,6 +91,10 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 ### **Similar UI Styles/References**
 
+When designing the UI for our game we have followed different UI styles/references.
+
+
+
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:
 The fonts that are going to be used may vary for the final version of the game. The initial fonts are:

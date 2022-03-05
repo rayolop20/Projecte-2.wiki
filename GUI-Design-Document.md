@@ -69,7 +69,19 @@ This is a turn-based combat system, which means the concept of the combat menu w
 
 ### **Pause Menu**
 
+The pause menu of our game, which appears when pressing the ESC key, will be very simple, as it will be formed by a rectangle in front of the screen, with a text showing that the game is paused, below there will be multiple rectangles with the different options of the menu.
 
+* Resume: The pause menu will be closed and the game will continue.
+
+* Save and Load: This will lead to a new screen showing wheter to save or load a game.
+
+* Options: This will lead to a new screen where the player will be able to change the settings such as the audio volume, video settingg and FPS Cap. 
+
+* Exit (Continue Playing): This option will ask the player if he wants to continue playing or leave to main screen.
+
+* Stats: This will show the stats of the game, which include victories, damage dealt, damage taken or enemies defeated.
+
+* Objects: This will show a list of all the objects the player has.
 
 ### **Pause Menu Diagram Flow**
 

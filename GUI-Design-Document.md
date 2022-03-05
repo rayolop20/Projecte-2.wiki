@@ -61,6 +61,10 @@ This is a turn-based combat system, which means the concept of the combat menu w
 
 * Use of the font on the bottom right of the screen showing a the amount of Hit Points and Magic Points each character has, consisting of the actual number and the maximum amount they can have.
 
+### **Combat Menu Diagram Flow**
+
+![Combat Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Diagram.png)
+
 ### **Combat Menu Concept**
 
 ### **Pause Menu**

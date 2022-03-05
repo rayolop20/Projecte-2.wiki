@@ -53,6 +53,14 @@ We will create the buttons using simple geometric forms and the color palette th
 
 ### **Combat Menu**
 
+This is a turn-based combat system, which means the concept of the combat menu will be made around it. Using different boxes to provide all the information needed without overwhelming the player with excess of numbers or text, only relevant or important information should be shown such as health, magic points, initial actions that can be shown such as the attack menu or objects menu.
+
+* Use of a dialogue box on the bottom side of the screen with the planned fonts of the game, in order to show what is happening during the combat which include attacks being used, amount of damage dealt or taken or items used, it will only show up between actions while hiding the other Combat UI elements.
+
+* Use of a box on the bottom left side of the screen with the different options of the player, which include Attack, Special, Objects and Run. The objects and special will develop into another submenu with a list of special attacks or objects that can be used.
+
+* Use of the font on the bottom right of the screen showing a the amount of Hit Points and Magic Points each character has, consisting of the actual number and the maximum amount they can have.
+
 ### **Combat Menu Concept**
 
 ### **Pause Menu**

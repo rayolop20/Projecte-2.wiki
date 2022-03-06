@@ -99,6 +99,12 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 *Final Fantasy IX*
 
+* Blasphemous
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Blasphemous%20Main%20Menu.png)
+
+*Blasphemous*
+
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:
 The fonts that are going to be used may vary for the final version of the game. The initial fonts are:

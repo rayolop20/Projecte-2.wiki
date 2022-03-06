@@ -99,11 +99,17 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 *Final Fantasy IX*
 
-* Blasphemous
+* Blasphemous:
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Blasphemous%20Main%20Menu.png)
 
 *Blasphemous*
+
+* Pokemon:
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pokemon%20PauseMenu.png)
+
+*Pokemon*
 
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:

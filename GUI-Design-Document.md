@@ -75,7 +75,7 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 * Save and Load: This will lead to a new screen showing wheter to save or load a game.
 
-* Options: This will lead to a new screen where the player will be able to change the settings such as the audio volume, video settingg and FPS Cap. 
+* Options: This will lead to a new screen where the player will be able to change the settings such as the audio volume, video settings and FPS Cap. 
 
 * Exit (Continue Playing): This option will ask the player if he wants to continue playing or leave to main screen.
 

@@ -93,7 +93,11 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 When designing the UI for our game we have followed different UI styles/references.
 
+*Final Fantasy IX: Our combat system is modeled after this game’s own combat system. Similar ideas can be appreciated between both combat systems, as we can see on the bottom left side of the screen we can find the action menu and on the left side there are the stats of the players displayed(Health Points and Magic Points).
 
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/FinalFantasyIX%20Combat%20system.jpg)
+
+*Final Fantasy IX*
 
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:

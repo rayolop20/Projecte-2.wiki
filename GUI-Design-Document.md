@@ -32,12 +32,12 @@ The three main pillars that the UI will follow are:
 
 The menu consists on four simple buttons with text. Which are:
 
-* Play, to start a new game or a previous save
+* Adventure, to start a new game or a previous save
 * Options, where the audio or video settings can be changed
 * Credits, where the player can find all the information about the team
-* Exit Game, close and exit the application
+* Exit, close and exit the application
 
-We will create the buttons using simple geometric forms and the color palette that we have previously shown in the Art Bible, a menu that will be composed by a simple background containing the title of the game and the main characters with the four buttons mentioned above.
+We will create a dark background related to the game visual art using the color palette that we have previously shown in the Art Bible, a menu that will be composed by different texts containing all the options of the game and finally a main character in the middle of the screen.
 
 ### **Main Menu Diagram Flow**
 
@@ -45,7 +45,7 @@ We will create the buttons using simple geometric forms and the color palette th
 
 ### **Main Menu Concept**
 
-
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Concept.png)
 
 ### **HUD**
 

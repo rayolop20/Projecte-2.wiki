@@ -79,7 +79,7 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 * Exit (Continue Playing): This option will ask the player if he wants to continue playing or leave to main screen.
 
-* Stats: This will show the stats of the game, which include victories, damage dealt, damage taken or enemies defeated.
+* Stats: This will show the stats of the different characters and their skills.
 
 * Objects: This will show a list of all the objects the player has.
 

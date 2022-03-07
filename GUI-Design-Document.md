@@ -95,21 +95,21 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 * Final Fantasy IX: Our combat system is modeled after this game’s own combat system. Similar ideas can be appreciated between both combat systems, as we can see on the bottom left side of the screen we can find the action menu and on the left side there are the stats of the players displayed(Health Points and Magic Points).
 
-![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/FinalFantasyIX%20Combat%20system.jpg)
-
 *Final Fantasy IX Combat UI*
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/FinalFantasyIX%20Combat%20system.jpg)
 
 * Blasphemous: For our main menu we took Blasphemous as inspiration, mainly because it has a simple menu with basic options to choose between and the dark style created by the background character. Having the menu options on the right side of the screen leaves a wide space to focus on the main character, bosses of the game or the logo while having the menu as a secondary but visible option.
 
-![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Blasphemous%20Main%20Menu.png)
-
 *Blasphemous Main Menu*
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Blasphemous%20Main%20Menu.png)
 
 * Pokemon: For the pause menu we took Pokemon as an example. using the same style of a rectangle with the different options listed, not only it fits with our idea of the game but also helps the player to access and easy and fast menu, options are clear and do not lead to any confusion or misunderstanding. This kind of menu works well with the overall UI of the game.
 
-![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pokemon%20PauseMenu.png)
-
 *Pokemon Pause Menu*
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pokemon%20PauseMenu.png)
 
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:

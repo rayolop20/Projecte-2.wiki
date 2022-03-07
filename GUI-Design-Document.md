@@ -85,7 +85,7 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 ### **Pause Menu Diagram Flow**
 
-![Pause Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Diagram.png)
+![Pause Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Diagram%20b.png)
 
 ### **Pause Menu Concept**
 

@@ -6,6 +6,7 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 * turn based fights
 * 2D ortogonal Map
 * Exploration Map
+* Interactive NPC
 
 ## Index
 

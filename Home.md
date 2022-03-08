@@ -7,7 +7,7 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 * 2D ortogonal Map
 * Exploration Map
 * Interactive NPC
-
+* Equipable items
 ## Index
 
 [Home](https://github.com/rayolop20/Projecte-2/wiki)

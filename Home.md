@@ -2,9 +2,10 @@
 
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
 
-## Explosive RPG
-
-We are a group of students from CITM and we have to make a 2D RPG for project II.
+# Technicals goals
+* turn based fights
+* 2D ortogonal Map
+* Exploration Map
 
 ## Index
 

@@ -125,7 +125,7 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 *Castelvania Main Menu*
 
-https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Castelvania.jpg
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Castelvania.jpg)
 
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:

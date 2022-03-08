@@ -35,12 +35,13 @@ Since Bood War is based on games like Castlevania and Blasphemous we've chosen s
 * Adventurous
 
 ## Music
-
-### Style
+For the game music we'll use a chiptune music divided into two styles, a slower and darker tone for the exploration segments and another tone more energetic for combat.
 
 ### Instrumentation
-
+How we want to simulate the chiptune music of the 80's games, we'll be using DPCM samples that the consoles like NES and Famicom used in their games.
+ 
 ### Recording/Engineering Philosophy
+All the game tracks are royalty free compositions developed by Feliyan Studios. Link to his website [www.fesliyanstudios.com](https://www.fesliyanstudios.com)
 
 ### Dynamic Range
 

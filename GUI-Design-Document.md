@@ -113,6 +113,20 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pokemon%20PauseMenu.png)
 
+### **Other examples**
+
+*Pokemon Combat Menu*
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Pokemon.jpg)
+
+*Devil May Cry 5 Pause Menu*
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Devil%20May%20Cry%205.jpg)
+
+*Castelvania Main Menu*
+
+https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Castelvania.jpg
+
 ### **Font**
 The fonts that we plan to incorporate are subject to vary depending on the level of finish we achieve. Even so, the fonts that we plan to use now are the following:
 The fonts that are going to be used may vary for the final version of the game. The initial fonts are:

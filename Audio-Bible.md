@@ -28,6 +28,11 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 
 ## Audio Pillars
+Since Bood War is based on games like Castlevania and Blasphemous we've chosen similar paths when choosing the audio of our game. So our Audio pilars will be:
+* Retro-Nostalgic
+* Gloomy
+* Mysterious
+* Adventurous
 
 ## Music
 

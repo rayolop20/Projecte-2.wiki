@@ -1,7 +1,6 @@
-# Blood War
+## Tech Design Document
 
-Blood War is a 2D RPG Turn-Based videogame 
-by Explosive RPG.
+This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
 
 ## Explosive RPG
 

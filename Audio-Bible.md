@@ -48,6 +48,12 @@ All the game tracks are royalty free compositions developed by Feliyan Studios. 
 ## Sound Effects
 
 ### Ambience
+There are five main scenarios where the ambience of the game audio changes. 
+> The catacombs: Used in the tutorial, this ambience is glommy and has the slowest track tempo.
+> The castle: This is the first level of the game ant the ambience that the player will hear mostly, is composed with dark and gloomy music and a slow track tempo.
+> The second dloor: The second level of the game has similar ambience to the first, but his ambience is more intense and the track tempo is faster.
+> Fighting: The ambience when the player fights is intense and energetic and the track tempo is the fastest.
+> Boss fight: Similar to the fighting ambience but has more intensity.
 
 ### Sound Palette
 

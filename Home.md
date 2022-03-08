@@ -8,7 +8,9 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 * Exploration Map
 * Interactive NPC
 * Equipable items
-## Index
+
+#Develop Tools
+We are going go use Microsoft Visual Studio 2019 and Tiled
 
 [Home](https://github.com/rayolop20/Projecte-2/wiki)
 

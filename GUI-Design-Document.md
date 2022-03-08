@@ -57,15 +57,17 @@ This is a turn-based combat system, which means the concept of the combat menu w
 
 * Use of a dialogue box on the bottom side of the screen with the planned fonts of the game, in order to show what is happening during the combat which include attacks being used, amount of damage dealt or taken or items used, it will only show up between actions while hiding the other Combat UI elements.
 
-* Use of a box on the bottom left side of the screen with the different options of the player, which include Attack, Special, Objects and Run. The objects and special will develop into another submenu with a list of special attacks or objects that can be used.
+* Use of a box on the bottom right side of the screen with the different options of the player, which include Attack, Special, Objects and Run. The objects and special will develop into another submenu with a list of special attacks or objects that can be used.
 
-* Use of the font on the bottom right of the screen showing a the amount of Hit Points and Magic Points each character has, consisting of the actual number and the maximum amount they can have.
+* Use of the font on the bottom left of the screen showing the amount of Hit Points and Magic Points each character has, consisting of the actual number they can have.
 
 ### **Combat Menu Diagram Flow**
 
 ![Combat Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Diagram.png)
 
 ### **Combat Menu Concept**
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Concept.png)
 
 ### **Pause Menu**
 

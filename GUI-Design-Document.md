@@ -113,7 +113,7 @@ When designing the UI for our game we have followed different UI styles/referenc
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pokemon%20PauseMenu.png)
 
-### **Other examples**
+### **Other References**
 
 *Pokemon Combat Menu*
 

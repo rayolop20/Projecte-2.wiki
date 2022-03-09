@@ -39,7 +39,7 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 
 **Joan Damià**
 * Design
-* Github:[T4skar](https://github.com/T4skar)
+* Github:[JoanDamia](https://github.com/T4skar)
 
 **Miguel Rodriguez**
 * Design

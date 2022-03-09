@@ -43,21 +43,26 @@ How we want to simulate the chiptune music of the 80's games, we'll be using DPC
 ### Recording/Engineering Philosophy
 All the game tracks are royalty free compositions developed by Feliyan Studios. Link to his website: [www.fesliyanstudios.com](https://www.fesliyanstudios.com)
 
+### Implementation
+All music tracks of the game will play on loop.
+
 ### Dynamic Range
+The background music will be reproduced in a scale of 0 to 10.
 
 ## Sound Effects
 
 ### Ambience
 There are five main scenarios where the ambience of the game audio changes. 
-* The catacombs: Used in the tutorial, this ambience is glommy and has the slowest track tempo.
-* The castle: This is the first level of the game ant the ambience that the player will hear mostly, is composed with dark and gloomy music and a slow track tempo.
-* The second dloor: The second level of the game has similar ambience to the first, but his ambience is more intense and the track tempo is faster.
-* Fighting: The ambience when the player fights is intense and energetic and the track tempo is the fastest.
+* The catacombs: Used in the tutorial, this ambience is dark and glommy.
+* The castle: This is the first level of the game ant the ambience that the player will hear mostly, is composed with dark and gloomy music but more encoureging than the catacombs.
+* The second dloor: The second level of the game has similar ambience to the first, but his ambience is more intense.
+* Fighting: The ambience when the player fights is intense and energetic.
 * Boss fight: Similar to the fighting ambience but has more intensity.
 
 ### Sound Palette
 
 ### Dynamic Range
+The sound effects intensity will be in a scale of 0 to 10.
 
 ## Technology
 

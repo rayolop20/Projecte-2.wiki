@@ -1,8 +1,12 @@
 ## Tech Design Document
 
-#Index
+# Index
 
 [**Introduction**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Introduction)
+[**Develop Tools**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Develop-Tools)
+[**Target Hardware**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Target-Hardware)
+[**Branching**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Branching)
+[**Code Style**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Code-Style)
 
 # Introduction
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML

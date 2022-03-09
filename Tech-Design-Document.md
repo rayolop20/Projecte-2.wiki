@@ -49,6 +49,5 @@ When we finish the work, we push the changes on the main project, if this for so
 ```#C
 if (app->input->GetKey(SDL_SCANCODE_F9) == KEY_DOWN) {
 		debug = !debug;
-	
 	}
 ```

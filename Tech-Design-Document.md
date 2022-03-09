@@ -16,7 +16,7 @@ We are going go use Microsoft Visual Studio 2019 and Tiled
 We are using a main Branch where the project is working perfect, and another branch that the programers make, for add new implementations on the code, thanks this we can modify the code without delete or modify the work from the others programmers, an the same time we can push more than one brach without wait that the others programmers finished.
 When we finish the work, we push the changes on the main project, if this for something doesn't work, we Push back that push and then we see and Fix the errors. 
 
-[Image from diagram Branch]
+[https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/TDD_Documents/TDD-diagram-Branches.png]
 
 # Ia 
 we are going to use a Pathfinding for the enemies, where they are following you, and when you hit with them, you enter in to a fight with the enemy

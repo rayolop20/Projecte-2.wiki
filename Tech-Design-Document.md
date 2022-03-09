@@ -13,7 +13,9 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 We are going go use Microsoft Visual Studio 2019 and Tiled
 
 # Target Hardware
-|:awdsdad:|
+| awdsdad | awdsdad | awdsdad |
+|:--------:|:--------:|:--------:|
+
 
 # Branching
 We are using a main Branch where the project is working perfect, and another branch that the programers make, for add new implementations on the code, thanks this we can modify the code without delete or modify the work from the others programmers, an the same time we can push more than one brach without wait that the others programmers finished.

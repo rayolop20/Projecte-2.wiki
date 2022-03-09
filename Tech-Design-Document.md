@@ -47,6 +47,8 @@ When we finish the work, we push the changes on the main project, if this for so
 * We use virtual funtions to define generic functions that we will use in various modules.
 * Here we show some code examples of how we organize our code of some generic functions.
 ```#C
-var s = "JavaScript syntax highlighting";
-alert(s);
+if (app->input->GetKey(SDL_SCANCODE_F9) == KEY_DOWN) {
+		debug = !debug;
+	
+	}
 ```

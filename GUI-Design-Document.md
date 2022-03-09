@@ -49,11 +49,11 @@ We will create a dark background related to the game visual art using the color 
 
 ### **HUD**
 
-We are aiming for a simple with little to no components on the main screen, this is done in order to achieve an immversive world. The main use of the HUD will be to show different notifications, which could be "Press E to interact" or any tips the player might need to follow with their adventure. The HUD wil consist of:
+We are aiming for a simple HUD with little to no components on the main screen, this is done in order to achieve an immversive world and add the need of exploration. The main use of the HUD will be to show different notifications, which include "Press E to interact" or any tips the player may need to follow with their adventure. The HUD wil consist of:
 
-* Dialogue Boxes
+* Dialogue Boxes, made to display the text of NPCs'after interacting with them
 
-* Interactions Icons
+* Interactions Icons, simple icons to show you can interact with that NPC, object or any other feature that the player needs to interact with
 
 ### **HUD Concept**
 

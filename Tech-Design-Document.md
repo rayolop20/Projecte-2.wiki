@@ -30,3 +30,8 @@ When we finish the work, we push the changes on the main project, if this for so
 ![Branching Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/TDD_Documents/TDD-diagram-Branches.png)
 
 # Code Style
+
+```#C
+var s = "JavaScript syntax highlighting";
+alert(s);
+```

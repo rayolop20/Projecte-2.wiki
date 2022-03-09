@@ -1,5 +1,3 @@
-## Tech Design Document
-
 # Index
 
 [**Introduction**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Introduction)

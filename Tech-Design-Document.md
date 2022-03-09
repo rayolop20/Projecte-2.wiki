@@ -13,8 +13,14 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 We are going go use Microsoft Visual Studio 2019 and Tiled
 
 # Target Hardware
-| awdsdad | awdsdad | awdsdad |
-|:--------:|:--------:|:--------:|
+| Hardware | Minimum Requirements |
+|:--------:|:--------:|
+| CPU | 
+| GPU | 
+| RAM |
+| Disk Space| 
+| SO | 
+
 
 
 # Branching

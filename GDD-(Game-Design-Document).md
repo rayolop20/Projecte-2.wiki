@@ -31,13 +31,46 @@ The squad is made out of soldiers from all around the world with their own uniqu
 
 Team members can die, but the player is given the choice of reviving a team member with dark magic with the cost of making them demi-human.
 
-The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences.
+The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences. This means that when the loop restarts after all the characters die, they will keep some key elements, like knowledge on how to face different challenges, special skills and items they discoverd that they can use when restarting the loop (if they want). 
 
 the turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle.
 
-In each combat, the player can choose between fighting, fleeing (which has limited uses and then strong penalties for the player), using a special skill or using an Item.
+In each combat, the player can choose between fighting, fleeing (which has limited uses and then strong penalties for the player), using a special skill or using an Item. 
+
+There are different types of attacks and enemies can be more or less resistant to them. Our party, made out of 4 members, will have to be made out of a good variety of characters so that the team can always have a good offensive power. There will be a support class that will heal others and have less firepower, others will be more defense focused, being soldiers that can take a lot of damage and deal a good amount of focused damage as well. Finaly there will be a fighting-focused type of soldier that will have different ways of fighting many types of enemies. Each type of soldier is recognised by it's nation.
 
 Enemies hit hard, but with the right strategies and exploration, the player will be able to overcome every challenge if he is determined to do it.
+
+# Soldiers
+
+* Russian Sniper: She is a experienced scout with healing knowledge, she is the soldier with the lowest health that's why she keeps her distance with her Mosin-Nagant rifle and will try to have stronger soldiers protect her
+
+* French trench rusher: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
+
+* British infantry soldier: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
+
+* Italian Arditti: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
+
+* American dogmaster: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can aslo deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
+
+# Enemies and Bosses
+
+* Zombie
+
+* Vampire
+
+* Licanthrope
+
+* Skeleton
+
+* Corrupted soldiers
+
+* Dungeon Dweller
+
+* Countess
+
+*Friedrich Von Kryptoleg
+
 
 
 ## Maps
@@ -50,6 +83,9 @@ The castle will be the second area and will be the one where players discover wi
 The cursed tower will be the last and most demandindg part of the game, where it's asumed that the player knows how to properly play the game and is prepared to face multiple challenges.
 
 ## Units
+
+(coordenades)
+
 
 ## Ai
 

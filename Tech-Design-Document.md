@@ -41,6 +41,10 @@ When we finish the work, we push the changes on the main project, if this for so
 ![Branching Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/TDD_Documents/TDD-diagram-Branches.png)
 
 # Code Style
+* All variables, comments and functions should be written in English.
+* All variables and functions are well defined so that it cannot be confused.
+* All entities have their own module and all the elements have his own propieties and functions.
+* We use virtual funtions to define generic functions that we will use in various modules.
 
 ```#C
 var s = "JavaScript syntax highlighting";

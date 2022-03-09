@@ -52,5 +52,8 @@ if (app->input->GetKey(SDL_SCANCODE_F9) == KEY_DOWN) {
 	}
 ```
 ```#C
-
+for (int i = 0; i < points; ++i)
+{
+	// Write Anything
+}
 ```

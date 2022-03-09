@@ -57,3 +57,18 @@ for (int i = 0; i < points; ++i)
 	// Write Anything
 }
 ```
+* The variables are always written in lowercase, but if there are compound variables we write them first in lowercase and the second name the first letter goes with mayus. If we use acronyms we write them with mayus.
+**Single variable
+```#C
+variable
+```
+**Compound variable
+```#C
+compoundVariable
+
+```
+**Acronym variable
+```#C
+Avariable
+
+```

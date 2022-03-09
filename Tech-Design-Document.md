@@ -45,7 +45,7 @@ When we finish the work, we push the changes on the main project, if this for so
 * All variables and functions are well defined so that it cannot be confused.
 * All entities have their own module and all the elements have his own propieties and functions.
 * We use virtual funtions to define generic functions that we will use in various modules.
-
+* Here we show some code examples of how we organize our code of some generic functions.
 ```#C
 var s = "JavaScript syntax highlighting";
 alert(s);

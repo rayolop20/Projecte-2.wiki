@@ -57,7 +57,7 @@ We are aiming for a simple HUD with little to no components on the main screen, 
 
 ### **HUD Concept**
 
-![]()
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/HUD%20Concept.png)
 
 ### **Combat Menu**
 

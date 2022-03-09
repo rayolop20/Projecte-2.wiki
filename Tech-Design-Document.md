@@ -4,7 +4,7 @@
 
 [**Introduction**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Introduction)
 
-#Introduction
+# Introduction
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
 
 # Technicals goals

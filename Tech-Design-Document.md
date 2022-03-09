@@ -10,7 +10,7 @@ This is Blood wars Tech Desing document. We will develop this project using C++,
 * Equipable items
 
 # Develop Tools
-We are going go use Microsoft Visual Studio 2019 and Tiled
+We are going go use Microsoft Visual Studio 2019, Tiled and Github Desktop
 
 # Target Hardware
 | Hardware | Minimum Requirements |

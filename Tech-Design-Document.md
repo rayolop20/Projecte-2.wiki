@@ -29,5 +29,4 @@ When we finish the work, we push the changes on the main project, if this for so
 
 ![Branching Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/TDD_Documents/TDD-diagram-Branches.png)
 
-# Ia 
-we are going to use a Pathfinding for the enemies, where they are following you, and when you hit with them, you enter in to a fight with the enemy
+# 

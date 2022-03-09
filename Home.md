@@ -1,16 +1,6 @@
-## Tech Design Document
+## Explosive RPG
 
-This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
-
-# Technicals goals
-* turn based fights
-* 2D ortogonal Map
-* Exploration Map
-* Interactive NPC
-* Equipable items
-
-#Develop Tools
-We are going go use Microsoft Visual Studio 2019 and Tiled
+We are a group of students from CITM and we have to make a 2D RPG for project II.
 
 [Home](https://github.com/rayolop20/Projecte-2/wiki)
 

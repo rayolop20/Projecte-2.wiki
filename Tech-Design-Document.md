@@ -10,6 +10,8 @@
 
 [**Code Style**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Code-Style)
 
+[**XML**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#XML)
+
 # Introduction
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
 
@@ -74,7 +76,7 @@ Avariable
 
 ```
 # XML
-we are going to use XML for upload and save the Game information 
+We are going to use XML for upload and save the Game information 
 
 Int structure:
 ```#XML

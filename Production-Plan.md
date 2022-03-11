@@ -26,4 +26,4 @@
 
 ## **Budget**
 
-## **Milestone**
+## **Meetings**

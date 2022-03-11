@@ -72,6 +72,8 @@ MMGR is a small C++ library that keeps track of any memory locations that have n
 
 Visual Studios’ Diagnostic Tool is used to check if there is a high memory usage. Using this toll it is possible to avoid different errors and bugs that may cause a high memory usage, therefore slowing our game performance.
 
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/QA_Workflow/VS_LogoB.png)
+
 ## **Milestone Delivery Protocol**
 
 With a strict weekly mindset, we can control any problems that may occur during production allowing us to adapt and reschedule any features. 

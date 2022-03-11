@@ -35,17 +35,35 @@
 
 ## **Production Workflow**
 
+Each stage in production will slightly differ between test procedures, as we need to fully test each build before releasing.
+
 * **Pre-Production: Defining Concept and Documentation**
+
+During the period of pre-production we have documented all the necessary information and concepts needed to start production. We have a solid idea, well defined.A Pitch presentation has also been done for investors. We cleaned the base code and implemented the base functions for 2D games, this will help for next production stage, as we will have the base work done. 
+
+### Workflow
+
+* Weekly meetings
+
+* Task revision
 
 * **Production: Vertical Slice and Alpha**
 
+### Workflow
+
 * **Post-Production:**
+
+### Workflow
 
 ## **QA Software**
 
 * **Optick**
 
-* **App veyor**
+* **AppVeyor**
+
+AppVeyor is a tool for projects with continuous code integration. It is used to keep track of each commit and save different build versions. It will automatically compile our repository and checks if the latest commit has any compile errors. Uploading commits with errors will trigger an automatic email to all team members informing about the situation.
+
+This app will be really useful to know if our lastet commit runs properly or if we need to revert to a previous build in order to keep working. 
 
 * **MMGR**
 

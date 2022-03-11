@@ -2,34 +2,34 @@
 
 [**Production Workflow**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#production-workflow)
 
-* [**Pre-Production: Defining Concept and Documentation**]()
-* [**Production: Vertical Slice and Alpha**]()
-* [**Post-Production:**]()
+* **Pre-Production: Defining Concept and Documentation**
+* **Production: Vertical Slice and Alpha**
+* **Post-Production:**
 
 [**QA Software**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#qa-software)
 
-* [**App veyor**]()
-* [**MMGR**]()
-* [**Visual Studios' Diagnostic Tools**]()
+* **App veyor**
+* **MMGR**
+* **Visual Studios' Diagnostic Tools**
 
 [**Milestone Delivery Protocol**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#milestone-delivery-protocol)
 
-* [**Internal**]()
-* [**External**]()
+* **Internal**
+* **External**
 
 [**Bugs**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#bugs)
 
-* [**Github Issues**]()
-* [**Testing and Reporting Workflow**]()
-* [**Bug Fixing**]()
-* [**Reporting Bugs**]()
-* [**Template**]()
-* [**Labels**]()
+* **Github Issues**
+* **Testing and Reporting Workflow**
+* **Bug Fixing**
+* **Reporting Bugs**
+* **Template**
+* **Labels**
 
 [**Process for Quality Assurance and Quality Testing**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#process-for-quality-assurance-and-quality-testing)
 
-* [**Internal QA**]()
-* [**External QA**]()
+* **Internal QA**
+* **External QA**
 
 ## **Production Workflow**
 

@@ -6,7 +6,7 @@
 * [**Production: Vertical Slice and Alpha**]()
 * [**Post-Production:**]()
 
-[**QA Software**]()
+[**QA Software**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#qa-software)
 
 * [**App veyor**]()
 * [**MMGR**]()

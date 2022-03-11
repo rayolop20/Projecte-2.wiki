@@ -26,7 +26,7 @@
 * [**Template**]()
 * [**Labels**]()
 
-[**Process for Quality Assurance and Quality Testing**]()
+[**Process for Quality Assurance and Quality Testing**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#process-for-quality-assurance-and-quality-testing)
 
 * [**Internal QA**]()
 * [**External QA**]()

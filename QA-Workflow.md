@@ -150,4 +150,6 @@ The tool to report bugs will be Github Issues. To report a bug we need to use th
 
 * **Internal QA**
 
+
+
 * **External QA**

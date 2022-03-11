@@ -12,7 +12,7 @@
 
 [**Budget**]()
 
-[**Milestone**]()
+[**Meetings**]()
 
 ## **Calendar**
 

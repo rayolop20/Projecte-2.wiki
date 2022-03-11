@@ -58,7 +58,7 @@ During the period of pre-production we have documented all the necessary informa
 
 * **AppVeyor**
 
-![]()
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/QA_Workflow/Appveyor_Logo.png)
 
 AppVeyor is a tool for projects with continuous code integration. It is used to keep track of each commit and save different build versions. It will automatically compile our repository and checks if the latest commit has any compile errors. Uploading commits with errors will trigger an automatic email to all team members informing about the situation.
 

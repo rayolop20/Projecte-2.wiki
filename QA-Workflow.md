@@ -111,11 +111,41 @@ Bug fixing commits will occur in the Bug-Fix Branch. After all bugs have been ad
 
 * **Reporting Bugs**
 
-
+The tool to report bugs will be Github Issues. To report a bug we need to use the green button "New Issue" and fill the template with the proper information, describing everything needed to know about the bug. If necessary an extra label can be added to an issue, providing important information related to the bug.
 
 * **Template**
 
+![](Template image goes here)
+
 * **Labels**
+
+![](Label image goes here)
+
+* **Graphical:** Graphical bug
+
+* **Game Stop:** Bug stops gameplay
+
+* **Game Break:** Bug breaks the game
+
+* **Testing:** The fix is being tested
+
+* **Bug Fixed:** Bug has been fixed
+
+* **Gameplay Crash:** Bug breaks the game when it happens
+
+* **Help Needed:** Help is needed in order to fix the bug
+
+* **Invalid:** This is not a bug
+
+* **Important** This bug needs a fast fix
+
+* **Not important** Can be left for some time
+
+* **Question:** More information about the bug is needed
+
+* **Valid** It is a bug
+
+* **Wont Fix** Bug won't be fixed
 
 * **Other**
 

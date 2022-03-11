@@ -74,3 +74,15 @@ Avariable
 
 ```
 # XML
+* XML Structure
+**Player: **
+```#XML
+<player>
+	<Position PositionX = "150" PositionY = "875"/>
+	<Vel yVel = "5" xVel = "5"/>
+	<Generals isJumping = "true" GodMode="false" dead = "false"/>
+	<Vides v = "3"/>
+
+</player>
+
+```

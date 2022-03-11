@@ -12,6 +12,10 @@
 
 ## **Calendar**
 
+### **Milestone**
+
+### **Sprints**
+
 ## **HacknPlan**
 
 ## **Risk and contingency list**

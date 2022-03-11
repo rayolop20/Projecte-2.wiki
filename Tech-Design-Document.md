@@ -74,7 +74,7 @@ Avariable
 
 ```
 # XML
-* XML Structure
+* Structure
 
 Int structure:
 ```#XML
@@ -92,7 +92,7 @@ Bools structure:
 
 ```
 
-XML structure:
+XML structure example:
 ```#XML
 <player>
 	<Position PositionX = "150" PositionY = "875"/>

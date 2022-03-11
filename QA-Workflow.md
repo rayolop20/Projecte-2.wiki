@@ -25,7 +25,6 @@
 * [**Reporting Bugs**]()
 * [**Template**]()
 * [**Labels**]()
-* [**Other**]()
 
 [**Process for Quality Assurance and Quality Testing**]()
 
@@ -146,8 +145,6 @@ The tool to report bugs will be Github Issues. To report a bug we need to use th
 * **Question:** More information about the bug is needed
 
 * **Wont Fix** Bug won't be fixed
-
-* **Other**
 
 ## **Process for Quality Assurance and Quality Testing**
 

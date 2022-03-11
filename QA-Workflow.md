@@ -1,6 +1,6 @@
 ## **Index**
 
-[**Production Workflow**]()
+[**Production Workflow**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#production-workflow)
 
 * [**Pre-Production: Defining Concept and Documentation**]()
 * [**Production: Vertical Slice and Alpha**]()
@@ -12,12 +12,12 @@
 * [**MMGR**]()
 * [**Visual Studios' Diagnostic Tools**]()
 
-[**Milestone Delivery Protocol**]()
+[**Milestone Delivery Protocol**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#milestone-delivery-protocol)
 
 * [**Internal**]()
 * [**External**]()
 
-[**Bugs**]()
+[**Bugs**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#bugs)
 
 * [**Github Issues**]()
 * [**Testing and Reporting Workflow**]()

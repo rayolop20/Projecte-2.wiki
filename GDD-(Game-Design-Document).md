@@ -40,19 +40,77 @@ There are different types of attacks and enemies can be more or less resistant t
 
 Enemies hit hard, but with the right strategies and exploration, the player will be able to overcome every challenge if he is determined to do it.
 
+
 ###  Soldiers
 
 * Russian Sniper: She is a experienced scout with healing knowledge, she is the soldier with the lowest health that's why she keeps her distance with her Mosin-Nagant rifle and will try to have stronger soldiers protect her.
 
+ * Stats and weapons
+  * 50 Health
+  * 25 speed
+  * Mosin-Nagant: 30 damage
+
+
   * Special Skills
+    1. Focus: 25% damage buff
+    2. K projectile: +100% damage against bosses
+    3. Bandage and medicines: 40% of the health bar resored
+    4. Relaxing vapors: Gradualy heals the party (5% each turn)
 
 * French trench rusher: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
 
+ * Stats and weapons
+  * 50 Health
+  * 60 speed
+  * Clous Français and Revolver: 35 Damage
+
+ * Special Skills
+    1. War Frenzy: 100% more speed, 100% more damage, -50% of health.
+    2. "Ils ne passeront pas": Takes out a chauchat lmg, deals 50 damage to all the enemies in two rounds (only three uses in a game)
+    3. "Fraternité": Boosts party damage 30%
+    4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight.
+
 * British infantry soldier: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
+
+ * Stats and weapons
+  * 75 Health
+  * 30 speed
+  * Lee enfield: 20 damage
+  * Lewis Machine gun: 12 damage (multiple enemies)
+
+  * Special Skills
+    1. For the King: +50% damage and +10% health to the team.
+    2. Hold this line: Adds extended mag to his lewis lmg. The next time he uses it, the damage will be doubled.
+    3. I'll cover you: Protects one specific member of the party.
+    4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round.
 
 * Italian Arditti: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
 
-* American dogmaster: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can aslo deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
+ * Stats and weapons
+  * 50 Health
+  * 50 speed
+  * Vilar perosa: 10 damage (affects groups of enemies)
+  * Carcano rifle: 15 damage (one enemy)
+
+  * Special Skills
+    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. 50% more damage
+    2. A la vittoria o tutti accopatti: 200% more damage for the whole team for a round, when the round ends, they'll have a general 25% debuff.
+    3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff 
+    4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team.
+
+* American dogmaster: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
+
+ * Stats and weapons
+  * 40 Health
+  * 50 speed
+  * BAR: 15 damage (multiple enemies, only 4 turns)
+  *Stubby (standard bite): 20 damage
+
+  * Special Skills
+    1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage
+    2. Search buddy: Stubby shows weak points. A specific enemy has a general defense debuff (30%)
+    3. BAR unloading: Unloads all the bar ammunition at a just one round, deals 30 damage to all the enemies, won't use BAR until the next fight.
+    4. Bring him back boy!: Saves a party member from death, only one use. 
 
 ###  Enemies and Bosses
 

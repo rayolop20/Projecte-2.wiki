@@ -2,9 +2,9 @@
 
 [**Calendar**]()
 
-* [**Milestones**]()
+* **Milestones**
 
-* [**Sprints**]()
+* **Sprints**
 
 [**HacknPlan**]()
 

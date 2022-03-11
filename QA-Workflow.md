@@ -6,7 +6,7 @@
 * [**Production: Vertical Slice and Alpha**]()
 * [**Post-Production:**]()
 
-[**QA software**]()
+[**QA Software**]()
 
 * [**Optick**]()
 * [**App veyor**]()
@@ -32,3 +32,14 @@
 
 * [**Internal QA**]()
 * [**External QA**]()
+
+## **Production Workflow**
+
+## **QA Software**
+
+## **Milestone Delivery Protocol**
+
+## **Bugs**
+
+## **Process for Quality Assurance and Quality Testing**
+

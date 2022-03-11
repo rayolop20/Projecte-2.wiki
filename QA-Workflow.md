@@ -135,6 +135,8 @@ The tool to report bugs will be Github Issues. To report a bug we need to use th
 
 * **Help Needed:** Help is needed in order to fix the bug
 
+* **Valid** It is a bug
+
 * **Invalid:** This is not a bug
 
 * **Important** This bug needs a fast fix
@@ -142,8 +144,6 @@ The tool to report bugs will be Github Issues. To report a bug we need to use th
 * **Not important** Can be left for some time
 
 * **Question:** More information about the bug is needed
-
-* **Valid** It is a bug
 
 * **Wont Fix** Bug won't be fixed
 

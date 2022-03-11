@@ -95,6 +95,10 @@ With a strict weekly mindset, we can control any problems that may occur during 
 
 * **Github Issues**
 
+Bugs are common in evert programming project, therefore they need to be managed properly. They are unexpected and require time to fix. It is always a tedious job to check each bug, in order to avoid being overwhelmed by a huge amount of bugs we need to keep track and fix them as soon as they are found. There is no possible way to determine how much time will be needed to fix every bug we may encounter, that is something we need to keep in mind during our project development.
+
+Releases will be teseted and bugs will get reported into Github Issues. Bug Reports will follow a solid template, in order to keep the issue clear and easy to understand.
+
 * **Testing and Reporting Workflow**
 
 * **Bug Fixing**

@@ -101,9 +101,17 @@ Releases will be teseted and bugs will get reported into Github Issues. Bug Repo
 
 * **Testing and Reporting Workflow**
 
+Each bug needs to be reviewed and reported, in order to keep an easy workflow we have develop a diagram:
+
+![](Diagram Goes here)
+
 * **Bug Fixing**
 
+Bug fixing commits will occur in the Bug-Fix Branch. After all bugs have been adressed, the QA lead will ensure they are finally fixed and no new bugs have been created in the process of fixing bugs, finally it will be merged into the master branch. 
+
 * **Reporting Bugs**
+
+
 
 * **Template**
 

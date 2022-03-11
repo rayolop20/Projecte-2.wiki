@@ -8,7 +8,6 @@
 
 [**QA Software**]()
 
-* [**Optick**]()
 * [**App veyor**]()
 * [**MMGR**]()
 * [**Visual Studios' Diagnostic Tools**]()
@@ -57,9 +56,9 @@ During the period of pre-production we have documented all the necessary informa
 
 ## **QA Software**
 
-* **Optick**
-
 * **AppVeyor**
+
+![]()
 
 AppVeyor is a tool for projects with continuous code integration. It is used to keep track of each commit and save different build versions. It will automatically compile our repository and checks if the latest commit has any compile errors. Uploading commits with errors will trigger an automatic email to all team members informing about the situation.
 
@@ -67,13 +66,28 @@ This app will be really useful to know if our lastet commit runs properly or if 
 
 * **MMGR**
 
+MMGR is a small C++ library that keeps track of any memory locations that have not been released causing a memory leak. This will help us solving any memory leak issues before releasing a final build.
+
 * **Visual Studios' Diagnostic Tools**
 
+Visual Studios’ Diagnostic Tool is used to check if there is a high memory usage. Using this toll it is possible to avoid different errors and bugs that may cause a high memory usage, therefore slowing our game performance.
+
 ## **Milestone Delivery Protocol**
+
+With a strict weekly mindset, we can control any problems that may occur during production allowing us to adapt and reschedule any features. 
 
 * **Internal**
 
 * **External**
+
+* Veritcal Slice
+  * Due date:
+
+* Alpha
+  * Due date:
+
+* Gold
+  * Due date:
 
 ## **Bugs**
 

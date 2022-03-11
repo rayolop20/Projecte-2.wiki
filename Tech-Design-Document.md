@@ -74,7 +74,7 @@ Avariable
 
 ```
 # XML
-* Structure
+we are going to use XML for upload and save the Game information 
 
 Int structure:
 ```#XML

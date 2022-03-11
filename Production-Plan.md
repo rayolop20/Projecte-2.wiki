@@ -2,6 +2,10 @@
 
 [**Calendar**]()
 
+*[**Milestones**]()
+
+*[**Sprints**]()
+
 [**HacknPlan**]()
 
 [**Risk and contingency list**]()

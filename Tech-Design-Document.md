@@ -75,7 +75,24 @@ Avariable
 ```
 # XML
 * XML Structure
-**Player: **
+
+Int structure:
+```#XML
+<player>
+	<Position PositionX = "150" PositionY = "875"/>
+</player>
+
+```
+
+Bools structure:
+```#XML
+<player>
+	<Generals isJumping = "true" GodMode="false" dead = "false"/>
+</player>
+
+```
+
+XML structure:
 ```#XML
 <player>
 	<Position PositionX = "150" PositionY = "875"/>
@@ -86,3 +103,4 @@ Avariable
 </player>
 
 ```
+

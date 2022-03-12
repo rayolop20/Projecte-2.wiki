@@ -126,7 +126,8 @@ Call the necesary includes (allways the .h) for Each module
 #include "Animation.h"
 #include "Point.h"
 ```
-**Functions**
+**Functions:**
+
 All the functions as accurate as possible, Remember put what type of function is
 ```#C
 void playerMove();

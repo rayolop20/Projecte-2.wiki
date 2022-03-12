@@ -109,23 +109,41 @@ We are going to use Loops **for**
 	}
 ```
 
-**Ifs:**
+**Conditionals:**
 All the ifs, the conditions need to be they must be in the following lines
 
 ```#C
-	If(Player = 0)
+	If (Player = 0)
                Player = 1;
 ```
 
-if we are using Booleans, the other conditional we are going to put it on else
+If we are using Booleans, the other conditional we are going to put it on else
 ```#C
-	If(Player = 0){
+	If (Player = 0){
                Player = true;
         }
-        else{
+
+        else {
         Player = false;
         }
 ```
+
+**Classes and structs:**
+Use a struct when the class is essentially a data structure.
+
+class Player : public Module
+{
+public:
+	Player();
+
+	~Player();
+Private:
+
+public:
+	SDL_Rect player;
+	Collider* Wall = nullptr;
+
+};
 
 # XML
 We are going to use XML for upload and save the Game information 

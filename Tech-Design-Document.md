@@ -91,6 +91,24 @@ compoundVariable
 Avariable
 
 ```
+
+*Loops:*
+
+We are going to use Loops **for** 
+
+**For: ** when we are going to do Something that has to be done many times but only once Like Upload Enemies or put the coliders on the tiled:
+
+```#C
+	for (uint i = 0; i < MAX_COLLIDERS; ++i)
+	{
+		if (colliders[i] != nullptr && colliders[i]->pendingToDelete == true)
+		{
+			delete colliders[i];
+			colliders[i] = nullptr;
+		}
+	}
+```
+
 # XML
 We are going to use XML for upload and save the Game information 
 

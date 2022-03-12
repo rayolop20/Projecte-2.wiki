@@ -70,18 +70,18 @@ When we finish the work, we push the changes on the main project, if this for so
 
 # Method of delivery
 
-*Team_Name-Game_Name_v0.5.zip                         Game zipped
-     * Output                                         Game directory
-            * Assets                                  Assets directory, it could contain
+* Team_Name-Game_Name_v0.5.zip                         //Game zipped
+     *  Output                                         //Game directory
+            * Assets                                   //Assets directory, it could contain
                      * multiple sub-dirs and files
                      * Assets license files must be near
                      * the asset file
-            *game_name.exe                            Main binary for the game (release)
-            *config.xml                               Configuration file
-            *save_game.xml                            Save game
-            *Xxx.dll                                  ONLY required DLLs to run the game
-     *LICENSE                                         Game license file
-     *README.md                                       Game detailed info
+            * game_name.exe                            //Main binary for the game (release)
+            * config.xml                               //Configuration file
+            * save_game.xml                            //Save game
+            * Xxx.dll                                  //ONLY required DLLs to run the game
+     * LICENSE                                         //Game license file
+     * README.md                                       //Game detailed info
 
 # Version List
 1. For the 13th of March of 2022, the wiki of the game should be completed and checked to be correct. Also some basis should be coded, such as colisions or the entity system.

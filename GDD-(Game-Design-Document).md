@@ -36,6 +36,13 @@ the turn based combat is based on decision making, pushing the player to his lim
 
 In each combat, the player can choose between fighting, fleeing (which has limited uses and then strong penalties for the player), using a special skill or using an Item. 
 
+Our characters have Attack, Health points, speed and mana.
+
+ * Attack stands for the damage dealt with a standard attack.
+ * Health points stands for the amount of damage our characters can take before dying
+ * Speed helps our characters dodge attacks and avoid damage, the higher it is, the easier they can dodge an attack. 
+ * Mana is the energy they need to use some of their special skills. Every character has 100 mana
+
 There are different types of attacks and enemies can be more or less resistant to them. Our party, made out of 4 members, will have to be made out of a good variety of characters so that the team can always have a good offensive power. There will be a support class that will heal others and have less firepower, others will be more defense focused, being soldiers that can take a lot of damage and deal a good amount of focused damage as well. Finaly there will be a fighting-focused type of soldier that will have different ways of fighting many types of enemies. Each type of soldier is recognised by it's nation.
 
 Enemies hit hard, but with the right strategies and exploration, the player will be able to overcome every challenge if he is determined to do it.
@@ -43,99 +50,190 @@ Enemies hit hard, but with the right strategies and exploration, the player will
 
 ###  Soldiers
 
-* Russian Sniper: She is a experienced scout with healing knowledge, she is the soldier with the lowest health that's why she keeps her distance with her Mosin-Nagant rifle and will try to have stronger soldiers protect her.
+* Russian Sniper: She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
 
  * Stats and weapons
   * 50 Health
   * 25 speed
-  * Mosin-Nagant: 30 damage
+  * Mosin-Nagant: 45 damage, needs one turn to reload each shot. (+25% mana if used)
 
 
   * Special Skills
-    1. Focus: 25% damage buff
-    2. K projectile: +100% damage against bosses
-    3. Bandage and medicines: 40% of the health bar resored
-    4. Relaxing vapors: Gradualy heals the party (5% each turn)
+    1. Focus: 25% damage buff (20% mana)
+    2. K projectile: +100% damage against bosses (50% mana)
+    3. Bandage and medicines: 40% of the health bar resored (20% mana)
+    4. Relaxing vapors: Gradualy heals the party (5% each turn) (30% mana)
 
 * French trench rusher: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
 
  * Stats and weapons
   * 50 Health
   * 60 speed
-  * Clous Français and Revolver: 35 Damage
+  * Clous Français and Revolver: 35 Damage (+50 % mana if used)
 
  * Special Skills
-    1. War Frenzy: 100% more speed, 100% more damage, -50% of health.
+    1. War Frenzy: 100% more speed, 100% more damage, -50% of health. 
     2. "Ils ne passeront pas": Takes out a chauchat lmg, deals 50 damage to all the enemies in two rounds (only three uses in a game)
-    3. "Fraternité": Boosts party damage 30%
-    4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight.
+    3. Fraternité: Boosts party damage 30% (-60% mana)
+    4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
 
 * British infantry soldier: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
 
  * Stats and weapons
   * 75 Health
-  * 30 speed
-  * Lee enfield: 20 damage
-  * Lewis Machine gun: 12 damage (multiple enemies)
+  * 40 speed
+  * Lee enfield: 20 damage, +10 speed (+ 20% mana if used)
+  * Lewis Machine gun: 12 damage, -10 speed (multiple enemies) (+30% mana if used)
 
   * Special Skills
-    1. For the King: +50% damage and +10% health to the team.
-    2. Hold this line: Adds extended mag to his lewis lmg. The next time he uses it, the damage will be doubled.
-    3. I'll cover you: Protects one specific member of the party.
-    4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round.
+    1. For the King: +50% damage and +10% health to the team. (70% mana)
+    2. Hold this line!: Adds extended mag to his lewis lmg. The next time he uses it, the damage will be doubled. (70% mana)
+    3. I'll cover you: Protects one specific member of the party, recieving aall of his/her damage.
+    4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
 
 * Italian Arditti: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
 
  * Stats and weapons
   * 50 Health
   * 50 speed
-  * Vilar perosa: 10 damage (affects groups of enemies)
-  * Carcano rifle: 15 damage (one enemy)
+  * Vilar perosa: 10 damage (affects groups of enemies) (+30% mana)
+  * Carcano rifle: 15 damage (one enemy) (+40% mana)
 
   * Special Skills
-    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. 50% more damage
+    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. 50% more damage (80% mana)
     2. A la vittoria o tutti accopatti: 200% more damage for the whole team for a round, when the round ends, they'll have a general 25% debuff.
-    3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff 
-    4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team.
+    3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff (70% mana)
+    4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team. (40% mana)
 
 * American dogmaster: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
 
  * Stats and weapons
   * 40 Health
   * 50 speed
-  * BAR: 15 damage (multiple enemies, only 4 turns)
-  *Stubby (standard bite): 20 damage
+  * BAR: 15 damage (multiple enemies, only 4 turns) (+35% mana)
+  *Stubby (standard bite): 20 damage (+35% mana)
 
   * Special Skills
-    1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage
-    2. Search buddy: Stubby shows weak points. A specific enemy has a general defense debuff (30%)
-    3. BAR unloading: Unloads all the bar ammunition at a just one round, deals 30 damage to all the enemies, won't use BAR until the next fight.
-    4. Bring him back boy!: Saves a party member from death, only one use. 
+    1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage (40% mana)
+    2. Search buddy: Stubby shows weak points. A specific enemy has a general defense debuff 30%. (50% mana)
+    3. Don't shoot, let them burn: Puts a bite-activated flamethrower on stubby, makes 10 damage to all enemies + 10 damage in the next 3 rounds. 
+       (-80% mana)
+    4. Bring him back boy!: Saves a party member from death, only one use. (100% mana)
 
 ###  Enemies and Bosses
 
+Being very weak means the attack of our characters deals +100% damage to them.
+Being weak means a 50% more damage dealt by our characters.
+Being resistant means -50% damage dealt by our characters.
+
 * Zombie
 
-  * The most basic enemie. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemie.
+  * The most basic enemy. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemie.
 
-Weak to: Phisic damage, bullets,arcane magic, blood magic
+   * 35 Health
+   * 10 damage
+   * 10 speed
+   *can posion the soldiers.
 
+    1. Very weak to: Fire 
+    2. weak to: sniper shots (50% more damage), blood magic.
+    3. Resisant to: Poison.
 
 * Vampire
 
+  *  A immortal but not invincible enemy. Won't usualy fight with others of his kind unless a more powerful vampire calls him.
+
+   * 65 health
+   * 20 damage
+   * 30 speed
+
+    1.  Weak to: Fire, poison.
+    2.  Resistant to: Blood magic.
+
+
 * Licanthrope
+
+  *  Uncontrolable beast that once was a human. Very fast and strong. Will always fight alone
+
+   * 80 health
+   * 30 damage
+   * 40 speed
+
+    1. Very weak to: Silver bullets, will die instantly when used against him.
+    2.  Weak to: Fire, arcane magic.
+    3. Resistant to: poison, blood magic.
 
 * Skeleton
 
+  *  A human that died long ago, returned from death and controled by the evil loop to fight all of the humans that enter it. Usualy fights in groups.
+
+   * 40 health
+   * 20 damage
+   * 15 speed
+
+    1.  Weak to: Arcane magic.
+    2.  Resistant to: poison, blood magic.
+
 * Corrupted soldiers
+
+  *  Soldiers that sucumbed to the power of the artifact and the loop. Their weapons are stronger but they will die easily
+
+   * 20 health
+   * 25 damage
+   * 40 speed
+
+    1.  Weak to: blood magic, poison
+    2.  Resistant to: arcane magic, fire
 
 * Dungeon Dweller
 
+  *  The first boss, the first great wall our characters will have to face. Can revive his fallen undead soldiers and inspire them
+
+   * 150 health
+   * 30 damage
+   * 25 speed
+
+    1. Weak to: fire
+    2.  Resistant to: arcane magic, poison
+
+   * Special Skills
+
+   * Rise Soldiers!: He can revive undead soldiers to help him. They'll deal 50% more damage after being revived for two rounds.
+
+
 * Countess
+
+  *  Second boss. the countess of the castle a very powerful vampire very skilled on the use of blood magic. can seduce our characters to fight with her.
+     Has two vampires in form of bats to help her avoid damage, they are a part of her. 
+
+   * 170 health
+   * 30 damage
+   * 50 speed
+
+    1.  Weak to: fire, poison
+    2.  Resistant to: arcane magic, blood magic (immune)
+
+   * Special Skills
+
+   * Fight for me, love: Controls one of our characters to fight us, can come back if our characters substracts 50% of his/her health bar. 
+   * Drink blood and I'll be yours: Puts a curse into a soldier (-25% damage). 
 
 *Friedrich Von Kryptoleg
 
+ *  Last boss. The one that started it all, the most powerful being in the castle, he can control space and time. 
 
+   *  250 health
+   *  40 damage
+   *  50 speed
+
+    1. Weak to: arcane magic
+    2. Resistant to: blood magic, fire, posion
+  
+ * Special Skills
+
+   * I am the cosmos: Prepares a cosmic projectile that deals 70 damage, three turns to prepare
+   * Über: Buffs himself, 70 speed and arcane magic resistance
+   * You are nothing: Debuffs a party member, taking out his items and pasive skills for two rounds. 
 
 # Maps
 We are going to make three different levels with many paths to follow (although the end of the level will always remain the same).
@@ -148,7 +246,7 @@ The cursed tower will be the last and most demandindg part of the game, where it
 
 # Units
 
-(coordenades)
+Isometric map, using meters as the unit to mesure space. 
 
 
 #  Ai
@@ -157,15 +255,49 @@ Mid fights, enemies will act in diferent ways depending on how we fought, making
 
 #  Buildings
 
-Three main stages: dungeon, mid castle and great tower.
+* The Dungeon will have different cells and some traps to show the player how to explore and avoid enviromental threads.
+
+* The  castle will be a more refined place with a main hall that leads to three routs all of them with different challenges.
+  * The right direction will have three more different paths in which the player will have to choose correctly depending on what they answer a statue to succed. 
+  * The front direcion will be going to the stairs, where they'll mainly fight vampires and zombies. 
+  * Finally, the left direction will bring them to the library where they'll have two more directions to follow, one that leads to a secret path with a misterious item and another full of traps and treasures.
 
 # Items Stats
 
 For now items will act as buffs or different kinds of consumables for our characters:
 
+* Silver bullet: Puts a 30% buf to the damage the soldier equiped with it. It can also ne shot licanthropes. They aren't freqüent so the player will have 
+  to use them sparingly.
+
+* H.P Amulet +1/2/3: Key Item to succed, the player should search for all of them: Pasively upgrades the soldier's HP
+
+* Arcane spell: Item that applies arcane magic to a weapon. Can be unequiped.
+
+* Dragon Breath bullets: Item that applies fire damage to a weapon. Can be unequiped.
+
+* Arsenic flask: Item that applies poison to a weapon. Can be unequiped.
+
+* Vampire Curse: Item that applies blood magic to a weapon. Every time the soldier makes a basic attack he will loose 5% of his/her health. Cannot be 
+  unequiped by normal means, a sacred fountain is necessary. 
+
+* Meat and green plants stew: Consumable, +60% health (Can be purchased in a shop, with 10 coins)
+
+* Honey Sweet: Consumable, +40 mana (Can be purchased in a shop, with 5 coins)
+
+* Red Cross: + 25% damage to vampires and skelletons, melts after a fight with it equiped. (Can be purchased in a shop, with 15 coins)
+
+* Magic body armor: Extra 30 health, when broken it leaves health magic that cures the soldier using it 3 hp for three rounds. (Can be purchased in a 
+  shop, with 20 coins)
 
 #  Puzzles & Quests solutions
 
 Quests will be based on treasure hunting and NPC interactions (without counting the main quest of breaking the time loop).
 
+Every quest given by an NPC, or a playable character, will be mostly simple, with an objective and an award. 
+
+Example: In the beggining of the castle stage there will be an npc that will ask our team to search for an specific item with  a bague direction. The player will be able to go for that item and bring it to the npc i the same location that we found it, then he will give us a reward.
+
+Important Quest: there will be a special quest where we will find the french soldier before a hard fight, he will ask us to join the party, if we say yes we will have to leave one soldier and replace it with the french soldier (the one removed won't be lost). He is a very strong character but has a catch, he will be stealing resources (money) from us. If the player sees that something is wrong with him, there will be a point where he will ask the player to go on different paths to avoid traps, if we go on a different direction than the one he asked, we will find him and a secret room with treasures and the gold he stole. We can spare him and take some of the treasures or we can kill him (mini boss) and take all of the treasure. If we follow his instructions and don't find the secret room he will keep working for us at the cost of a greater loss of money. In that point we will be able to kill him and take back what he took, but the player will earn much less than the treasures hidden in the secret room. 
+
+Puzzles are very simple,  just traps with buttons on a secret spot that we will have to find. 
 

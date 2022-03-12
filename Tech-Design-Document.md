@@ -99,10 +99,19 @@ Avariable
 ```
 **Space:**
 
-All the time, we are going to separate with a space all the calculations and general code
+All the time, we are going to separate with a space all the calculations and general code 
 
 ```#C
      A = B + C;
+```
+```#C
+     if (c = a);
+```
+```#C
+     Void playerMove(int a, int MD, int c)
+```
+```#C
+     for (i = 0; i < 10; i++)
 ```
 
 **Includes:**

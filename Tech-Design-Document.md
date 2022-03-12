@@ -131,6 +131,7 @@ If we are using Booleans, the other conditional we are going to put it on else
 **Classes and structs:**
 Use a struct when the class is essentially a data structure.
 
+```#C
 class Player : public Module
 {
 public:
@@ -144,7 +145,7 @@ public:
 	Collider* Wall = nullptr;
 
 };
-
+```
 # XML
 We are going to use XML for upload and save the Game information 
 

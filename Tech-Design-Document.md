@@ -18,10 +18,10 @@
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
 
 #Objective and Complications
-*Game Idea
+* Game Idea
 our goal is to make a game that focuses on exploration, looking for items/equipment that will help you progress in the game by giving you more stats, it will also have a turn-based combat system with a pathfining system that when you come into contact with an enemy go into battle with him.
 
-*Complications
+* Complications
 
 We believe that we may have problems in:
     

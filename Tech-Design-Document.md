@@ -174,9 +174,10 @@ If we are using Booleans, the other conditional we are going to put it on else
 ```
 
 **Increase o decrease**
-If: we increase o decrease with ++ or --
 
-Else:  we increase o decrease with ++ or --
+* If: we increase o decrease with ++ or --
+
+* Else:  we increase o decrease with ++ or --
 
 Increase:
 ```#C

@@ -260,3 +260,75 @@ XML structure example:
 </player>
 
 ```
+
+# Version List
+1. For the 13th of March of 2022, the wiki of the game should be completed and checked to be correct. Also some basis should be coded, such as colisions or the entity system.
+2. For the 17th of April of 2022, the game should be playable, with these characteristics:
+SCREEN: LOGO
+* Team logo: custom art, avoid plain text
+* AUDIO: Sound FX characteristic for the logo
+SCREEN: TITLE
+* Game title, custom art, avoid plain text
+* Game SAVE/LOAD state to/from external file
+* AUDIO: Sound FX characteristic for the title appearing
+* AUDIO: Music track specific for the screen
+* UI: Main game menu (custom font): START - CONTINUE - OPTIONS - EXIT
+* UI: AUDIO: Buttons/controls fx feedback sounds
+SCREEN: GAMEPLAY
+* Implement a TOWN map with at least 3 locations to visit (i.e. House, Tavern,
+Graveyard...)
+* Implement at least **2 Playable Characters**, available as the base Team Party
+* Implement at least **3 NPC Characters** (town people, wizard, tavern…)
+* Implement at least **4 Dialogs** with branching with NPC characters (`Research:
+Dialog System`)
+* INPUTS: Keyboard/Gamepad inputs supported
+* UI: PAUSE menu available on pause
+* AUDIO: Music track specific for the screen
+* AUDIO: Music effects fade-in/fade-out, lower volume on PAUSE
+SCREEN: BATTLE
+* Implement at least **3 Types of Enemies** (or Boss) with different stats
+(`Research: RPG Enemies AI`)
+* Implement turn-based combat system, players and enemies should alternate attacks
+(`Research: RPG Turn-based Combat`)
+* UI: Implement a minimal menu to choose next player actions. (`Research: RPG UI
+Menus`)
+3. For the 25th of May of 2022, the game should be improved with these characteristics:
+
+* GitHub Actions automated builds (`Research: Automated builds CI + CD`)
+* Assets/Resources loaded from one or multiple ZIP files (`Research: Assets ZIP
+Management`)
+* ANIM: Animated logo in/out (`Research: Easing for UI Animations`)
+* ANIM: Title animation with easings (`Research: Easing for UI Animations`)
+* UI: Basic game config options implemented with custom font
+* UI: OPTION: GRAPHICS: Full Screen mode selection
+* UI: OPTION: GRAPHICS: VSync enabled
+* UI: OPTION: AUDIO: Music volume slider
+* UI: OPTION: AUDIO: Fx sounds volume slider
+* AUDIO: Sound feedback for buttons and sliders
+* AUDIO: Music track specific for the screen
+* Implement a DUNGEON map with at least 3 map-puzzles to solve (i.e. Activate level,
+Move rock, Push button…)
+* Implement at least **6 Types of Items** to collect (i.e. Keys, Fruits, Mana, Magic
+Orb...)
+* Implement at least **3 Quests** (i.e. speak with some NPC, kill some enemy, find
+some Item) (`Research: Quests and Missions`)
+* AUDIO: Minimum of 10 fx game sounds implemented
+* AUDIO: Sound feedback for menus controls
+* AUDIO: Minimum of 10 fx player/enemies sounds implemented
+* AUDIO: Music track specific for the screen
+* AUDIO: Music track specific for the screen
+4. For the 9th of July of 2022, the game must be finished with some improvements:
+* Game installer: Game should come on an installer. Also the game executable must
+include a custom icon and executable properties (metadata). (`Research: Installer
+Creation`)
+* UI: ANIM: Animated main menu (`Research: Easing and Splines for UI Animations`)
+* UI: ANIM: Animated options menu (`Research: Easing and Splines for UI Animations`)
+* UI: ANIM: Animated pause menu (`Research: Easing and Splines for UI Animations`)
+* UI: AUDIO: Sound feedback for the interface elements (when required)
+* UI: Allow basic Items selection and usage (HP/MP items)
+* UI: ANIM: Animated stats/inventory menu (`Research: Easing and Splines for UI
+Animations`)
+* UI: AUDIO: Sound feedback for buttons and other controls
+* FX: Implement at least **3 Particle Systems** (`Research: Particle System`)
+* UI: ANIM: Animated battle menu (`Research: Easing and Splines for UI Animations`)
+* UI: Minimal menu to CONTINUE or RETURN to TITLE

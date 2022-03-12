@@ -2,11 +2,13 @@
 
 [**Introduction**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Introduction)
 
-[**Objective and Complications**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Objective_and_Complications)
+[**Objective and Complications**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Objective-and-Complications)
 
 [**Develop Tools**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Develop-Tools)
 
 [**Target Hardware**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Target-Hardware)
+
+[**Performance Budgets**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Performance-Budgets)
 
 [**Branching**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Branching)
 
@@ -50,7 +52,11 @@ We are going go use Microsoft Visual Studio 2019, Tiled and Github Desktop
 | Disk Space| 250 MB |
 | SO | Windows 10 Enterprise |
 
+# Performance Budgets
 
+- The game should be running at stable 60 FPS or a minimum of 30 FPS
+- Maximum of 250 MB
+- Maximum of 30 seconds to load the levels and 5 seconds to start the fights (not including possible animations)
 
 # Branching
 We are using a main Branch where the project is working perfect, and another branch that the programers make, for add new implementations on the code, thanks this we can modify the code without delete or modify the work from the others programmers, an the same time we can push more than one brach without wait that the others programmers finished.
@@ -91,6 +97,13 @@ compoundVariable
 Avariable
 
 ```
+**Space**
+All the time, we are going to separate with a space all the calculations and general code
+
+```#C
+     A = B + C;
+```
+
 **Includes:**
 
 Call the necesary includes (allways the .h) for Each module
@@ -208,9 +221,3 @@ XML structure example:
 </player>
 
 ```
-
-# Performance Budgets
-
-- The game should be running at stable 60 FPS or a minimum of 30 FPS
-- Maximum of 250 MB
-- Maximum of 30 seconds to load the levels and 5 seconds to start the fights (not including possible animations)

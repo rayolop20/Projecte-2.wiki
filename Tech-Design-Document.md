@@ -104,8 +104,18 @@ Call the necesary includes (allways the .h) for Each module
 #include "Point.h"
 ```
 **Functions**
-
-
+All the functions as accurate as possible, Remember put what type of function is
+```#C
+void playerMove();
+```
+if Function is called on the same module don't need her type
+```#C
+playerMove();
+```
+if Function is called onother module first call app, then the module and then the function
+```#C
+app->player->playerMove();
+```
 **Loops:**
 
 We are going to use Loops **for** 

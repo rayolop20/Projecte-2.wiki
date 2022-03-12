@@ -19,3 +19,7 @@
   * [**Visual Hierarchy**]()
 
 [**Technical Guidelines**]()
+
+  * [**Exporting**]()
+
+  * [**Tools**]()

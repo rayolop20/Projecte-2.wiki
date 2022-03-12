@@ -97,7 +97,8 @@ compoundVariable
 Avariable
 
 ```
-**Space**
+**Space:**
+
 All the time, we are going to separate with a space all the calculations and general code
 
 ```#C

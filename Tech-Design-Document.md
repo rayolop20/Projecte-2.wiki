@@ -28,11 +28,11 @@ We are going go use Microsoft Visual Studio 2019, Tiled and Github Desktop
 # Target Hardware
 | Hardware | Minimum Requirements |
 |:--------:|:--------:|
-| CPU | 
-| GPU | 
-| RAM |
-| Disk Space| 
-| SO | 
+| CPU | Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs) |
+| GPU | nVidia 4200M |
+| RAM | 8 GB |
+| Disk Space| 250 MB |
+| SO | Windows 10 Enterprise |
 
 
 

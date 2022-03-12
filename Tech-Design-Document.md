@@ -72,7 +72,7 @@ When we finish the work, we push the changes on the main project, if this for so
 
 * Team_Name-Game_Name_v0.5.zip
      * Output 
-            * Assets
+     * Assets
                      * multiple sub-dirs and files
                      * Assets license files must be near
                      * the asset file

@@ -23,12 +23,12 @@ our goal is to make a game that focuses on exploration, looking for items/equipm
 
 *Complications
 
-    We believe that we may have problems in:
+We believe that we may have problems in:
     
-    *Combat system: we believe that establishing the turns will give us problems, since there will be more than one character in combat, and we will 
-    have to order them in some way.
+*Combat system: we believe that establishing the turns will give us problems, since there will be more than one character in combat, and we will 
+have to order them in some way.
 
-    *Pathfinding: Pathfinding can cause us problems since it makes it difficult for us, the fact that the enemy focuses on the character.
+*Pathfinding: Pathfinding can cause us problems since it makes it difficult for us, the fact that the enemy focuses on the character.
 
 # Technicals goals
 * turn based fights

@@ -2,6 +2,8 @@
 
 [**Introduction**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Introduction)
 
+[**Objective and Complications**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Objective_and_Complications)
+
 [**Develop Tools**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Develop-Tools)
 
 [**Target Hardware**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Target-Hardware)
@@ -11,8 +13,6 @@
 [**Code Style**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Code-Style)
 
 [**XML**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#XML)
-
-[**Objective and Complications**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Objective_and_Complications)
 
 # Introduction
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML

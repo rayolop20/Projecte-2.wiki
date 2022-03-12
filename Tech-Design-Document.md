@@ -110,6 +110,7 @@ We are going to use Loops **for**
 ```
 
 **Conditionals:**
+
 All the ifs, the conditions need to be they must be in the following lines
 
 ```#C
@@ -129,6 +130,7 @@ If we are using Booleans, the other conditional we are going to put it on else
 ```
 
 **Classes and structs:**
+
 Use a struct when the class is essentially a data structure.
 
 ```#C

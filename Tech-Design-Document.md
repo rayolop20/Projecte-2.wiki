@@ -73,13 +73,13 @@ When we finish the work, we push the changes on the main project, if this for so
 * Team_Name-Game_Name_v0.5.zip
      * Output 
      * Assets
-                     * multiple sub-dirs and files
-                     * Assets license files must be near
-                     * the asset file
-            * game_name.exe
-            * config.xml
-            * save_game.xml 
-            * Xxx.dll  
+     * multiple sub-dirs and files
+     * Assets license files must be near
+     * the asset file
+     * game_name.exe
+     * config.xml
+     * save_game.xml 
+     * Xxx.dll  
      * LICENSE 
      * README.md 
 

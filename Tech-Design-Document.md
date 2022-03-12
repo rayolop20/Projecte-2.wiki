@@ -91,6 +91,19 @@ compoundVariable
 Avariable
 
 ```
+**Includes**
+Call the necesary includes (allways the .h) for Each module
+
+```#C
+#ifndef __MODULEPLAYER_H__
+#define __MODULEPLAYER_H__
+
+#include "Module.h"
+#include "Animation.h"
+#include "Point.h"
+```
+**Functions**
+
 
 **Loops:**
 

@@ -46,7 +46,7 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 * Github: [Bankaster](https://github.com/Bankaster)
 
 **Angel Consola**
-* UI/UX
+* UI/UX & Art
 * Github: [DarkAvanger](https://github.com/DarkAvanger)
 
 **Yunqian Ao**

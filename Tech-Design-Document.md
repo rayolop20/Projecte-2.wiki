@@ -12,8 +12,23 @@
 
 [**XML**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#XML)
 
+[**Objective and Complications**](https://github.com/rayolop20/Projecte-2/wiki/Tech-Design-Document#Objective_and_Complications)
+
 # Introduction
 This is Blood wars Tech Desing document. We will develop this project using C++, SDL and XML
+
+#Objective and Complications
+*Game Idea
+our goal is to make a game that focuses on exploration, looking for items/equipment that will help you progress in the game by giving you more stats, it will also have a turn-based combat system with a pathfining system that when you come into contact with an enemy go into battle with him.
+
+*Complications
+
+    We believe that we may have problems in:
+    
+    *Combat system: we believe that establishing the turns will give us problems, since there will be more than one character in combat, and we will 
+    have to order them in some way.
+
+    *Pathfinding: Pathfinding can cause us problems since it makes it difficult for us, the fact that the enemy focuses on the character.
 
 # Technicals goals
 * turn based fights

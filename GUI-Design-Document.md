@@ -39,11 +39,11 @@ The menu consists on four simple buttons with text. Which are:
 
 We will create a dark background related to the game visual art using the color palette that we have previously shown in the Art Bible, a menu that will be composed by different texts containing all the options of the game and finally a main character in the middle of the screen.
 
-### **Main Menu Diagram Flow**
+`` Main Menu Diagram Flow ``
 
 ![Main Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Diagram%20Flow.png)
 
-### **Main Menu Concept**
+`` Main Menu Concept ``
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Concept.png)
 
@@ -55,7 +55,7 @@ We are aiming for a simple HUD with little to no components on the main screen, 
 
 * Interactions Icons, simple icons to show you can interact with that NPC, object or any other feature that the player needs to interact with
 
-### **HUD Concept**
+`` HUD Concept ``
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/HUD%20Concept.png)
 
@@ -69,11 +69,11 @@ This is a turn-based combat system, which means the concept of the combat menu w
 
 * Use of the font on the bottom left of the screen showing the amount of Hit Points and Magic Points each character has, consisting of the actual number they can have.
 
-### **Combat Menu Diagram Flow**
+`` Combat Menu Diagram Flow ``
 
 ![Combat Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Diagram.png)
 
-### **Combat Menu Concept**
+`` Combat Menu Concept ``
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Combat%20Menu%20Concept.png)
 
@@ -93,11 +93,11 @@ The pause menu of our game, which appears when pressing the ESC key, will be ver
 
 * Objects: This will show a list of all the objects the player has.
 
-### **Pause Menu Diagram Flow**
+`` Pause Menu Diagram Flow ``
 
 ![Pause Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Diagram%20b.png)
 
-### **Pause Menu Concept**
+`` Pause Menu Concept ``
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Pause%20Menu%20Concept.png)
 

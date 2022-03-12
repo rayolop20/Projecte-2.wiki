@@ -39,7 +39,7 @@ The menu consists on four simple buttons with text. Which are:
 
 We will create a dark background related to the game visual art using the color palette that we have previously shown in the Art Bible, a menu that will be composed by different texts containing all the options of the game and finally a main character in the middle of the screen.
 
-### **Main Menu Diagram Flow**
+  * ### **Main Menu Diagram Flow**
 
 ![Main Menu Diagram Flow](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/GUI_Design_Document/Main%20Menu%20Diagram%20Flow.png)
 

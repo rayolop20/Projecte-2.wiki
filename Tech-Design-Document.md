@@ -133,7 +133,7 @@ If we are using Booleans, the other conditional we are going to put it on else
 
 Use a struct when the class is essentially a data structure.
 
-Class elements must be written in this order
+Class elements must be written in this order:
 ```#C
 class Player : public Module
 {

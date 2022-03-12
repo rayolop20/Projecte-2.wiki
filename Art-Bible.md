@@ -4,16 +4,18 @@
 
 [**Art Style**]()
 
-[**Characters**]()
+  * [**Characters**]()
 
-[**Level of Detail**]()
+  * [**Scenarios**]()
 
-[**Camera**]()
+  * [**Level of Detail**]()
 
-[**Color and Palette**]()
+  * [**Camera**]()
 
-[**Atmosphere and Enviroment**]()
+  * [**Scale**]
 
-[**Animation Analysis**]()
+[**Color Palettes**]()
+
+  *[Visual Hierarchy]
 
 [**Technical Guidelines**]()

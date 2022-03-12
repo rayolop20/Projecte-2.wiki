@@ -12,7 +12,7 @@
 
   * [**Camera**]()
 
-  * [**Scale**]
+  * [**Scale**]()
 
 [**Color Palettes**]()
 

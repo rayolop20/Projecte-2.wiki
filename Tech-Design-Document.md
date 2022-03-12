@@ -120,7 +120,7 @@ app->player->playerMove();
 
 We are going to use Loops **for** 
 
-**For:** when we are going to do Something that has to be done many times but only once Like Upload Enemies or put the coliders on the tiled:
+when we are going to do Something that has to be done many times but only once Like Upload Enemies or put the coliders on the tiled:
 
 ```#C
 	for (uint i = 0; i < MAX_COLLIDERS; ++i)
@@ -132,7 +132,13 @@ We are going to use Loops **for**
 		}
 	}
 ```
-
+the variables is a number nad we have more than one, we are going to use i and Then j 
+```#C
+	for (uint i = 0; i < MAX_COLLIDERS; ++i){
+	   for (uint j = 0; j < MAX_COLLIDERS; ++j) 
+           {}
+        }
+```
 **Conditionals:**
 
 All the ifs, the conditions need to be they must be in the following lines

@@ -209,3 +209,8 @@ XML structure example:
 
 ```
 
+# Performance Budgets
+
+- The game should be running at stable 60 FPS or a minimum of 30 FPS
+- Maximum of 250 MB
+- Maximum of 30 seconds to load the levels and 5 seconds to start the fights (not including possible animations)

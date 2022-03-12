@@ -16,6 +16,6 @@
 
 [**Color Palettes**]()
 
-  *[Visual Hierarchy]
+  * [**Visual Hierarchy**]()
 
 [**Technical Guidelines**]()

@@ -92,7 +92,7 @@ Avariable
 
 ```
 
-*Loops:*
+**Loops:**
 
 We are going to use Loops **for** 
 
@@ -107,6 +107,24 @@ We are going to use Loops **for**
 			colliders[i] = nullptr;
 		}
 	}
+```
+
+**Ifs:**
+All the ifs, the conditions need to be they must be in the following lines
+
+```#C
+	If(Player = 0)
+               Player = 1;
+```
+
+if we are using Booleans, the other conditional we are going to put it on else
+```#C
+	If(Player = 0){
+               Player = true;
+        }
+        else{
+        Player = false;
+        }
 ```
 
 # XML
@@ -127,7 +145,6 @@ Bools structure:
 </player>
 
 ```
-
 XML structure example:
 ```#XML
 <player>

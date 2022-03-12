@@ -72,10 +72,10 @@ When we finish the work, we push the changes on the main project, if this for so
 
 * Team_Name-Game_Name_v0.5.zip                         //Game zipped
      * Output                                         //Game directory
-            * Assets                                   //Assets directory, it could contain
-                     * multiple sub-dirs and files
-                     * Assets license files must be near
-                     * the asset file
+            - Assets                                   //Assets directory, it could contain
+                     - multiple sub-dirs and files
+                     - Assets license files must be near
+                     - the asset file
             * game_name.exe                            //Main binary for the game (release)
             * config.xml                               //Configuration file
             * save_game.xml                            //Save game

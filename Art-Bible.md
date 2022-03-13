@@ -2,8 +2,6 @@
 
 [**References**]()
 
-Our main artistic reference is Blasphemous. We have also explored other games to seek for more references that could be useful for our videogame. Many of our artistic references come from The last faith (Dark gothic metroidvania) and Castelvania. Other references for our game with less artitstic impact have been Dark Souls and Bloodborne.
-
 [**Art Style**]()
 
   * [**Characters**]()
@@ -25,6 +23,11 @@ Our main artistic reference is Blasphemous. We have also explored other games to
   * [**Tools**]()
 
 ## **References**
+
+
+Our main artistic reference is Blasphemous. We have also explored other games to seek for more references that could be useful for our videogame. Many of our artistic references come from The last faith (Dark gothic metroidvania) and Castelvania. Other references for our game with less artitstic impact have been Dark Souls and Bloodborne.
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/Moodboard.png)
 
 ## **Art Style**
 

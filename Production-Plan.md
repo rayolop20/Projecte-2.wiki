@@ -28,4 +28,8 @@ We plan to have little to no problems if possible, we created a list of possible
 
 ## **Budget**
 
+We have created a budget to calculate the cost of each worker and the invesment that will be needed.
+
 ## **Meetings**
+
+Meetings will be done once a week, that meeting will occur on Fridays, where we will check the progress and discuss what will be done next week and what needs to be improve. 

@@ -35,23 +35,23 @@
 
 Each stage in production will slightly differ between test procedures, as we need to fully test each build before releasing.
 
-* **Pre-Production: Defining Concept and Documentation**
+### **Pre-Production: Defining Concept and Documentation**
 
 During the period of pre-production we have documented all the necessary information and concepts needed to start production. We have a solid idea, well defined.A Pitch presentation has also been done for investors. We cleaned the base code and implemented the base functions for 2D games, this will help for next production stage, as we will have the base work done. 
 
-### Workflow
+**Workflow**
 
 * Weekly meetings
 
 * Task revision
 
-* **Production: Vertical Slice and Alpha**
+### **Production: Vertical Slice and Alpha**
 
-### Workflow
+**Workflow**
 
-* **Post-Production:**
+### **Post-Production:**
 
-### Workflow
+**Workflow**
 
 ## **QA Software**
 

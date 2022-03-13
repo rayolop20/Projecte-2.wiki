@@ -40,6 +40,8 @@ Our scenario is set in an abandoned castle, consisting of a prision, the main ca
 
 ### **Level of detail**
 
+Taking into account the amount of time and the artistic style of pixel art, and the high level of detail of our references, we do not pretend to achieve that high level of detail, even though we will try to get a pleasant visual experience similar to our references with realistic shades and colors. The main focus will be the clearance of the characters while keeping dark shades in the background. 
+
 ### **Camera**
 
 ### **Scale**

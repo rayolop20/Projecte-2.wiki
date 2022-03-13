@@ -44,6 +44,8 @@ Taking into account the amount of time and the artistic style of pixel art, and 
 
 ### **Camera**
 
+The camera angle is a top-down perspective while moving around the world, the perspective will only change during combats in a 2D Pokemon battle style.
+
 ### **Scale**
 
 ## **Color Palettes**

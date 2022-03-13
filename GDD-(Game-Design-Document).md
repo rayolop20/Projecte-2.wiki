@@ -50,7 +50,9 @@ Enemies hit hard, but with the right strategies and exploration, the player will
 
 ## Soldiers
 
-### **Russian Sniper**: She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
+### **Russian Sniper**: 
+
+She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
 
  * Stats and weapons
   * 50 Health
@@ -64,7 +66,9 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Bandage and medicines: 40% of the health bar resored (20% mana)
     4. Relaxing vapors: Gradualy heals the party (5% each turn) (30% mana)
 
-### **French trench rusher**: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
+### **French trench rusher**: 
+
+A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
 
  * Stats and weapons
   * 50 Health
@@ -77,7 +81,9 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Fraternité: Boosts party damage 30% (-60% mana)
     4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
 
-### **British infantry soldier**: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
+### **British infantry soldier**:
+
+He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
 
  * Stats and weapons
   * 75 Health
@@ -92,7 +98,9 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
 
 
-### **Italian Arditti**: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
+### **Italian Arditti**: 
+
+A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
 
  * Stats and weapons
   * 50 Health
@@ -106,7 +114,9 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff (70% mana)
     4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team. (40% mana)
 
-###  **American dogmaster**: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
+###  **American dogmaster**: 
+
+A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
 
  * Stats and weapons
   * 40 Health

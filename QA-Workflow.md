@@ -102,7 +102,7 @@ Releases will be teseted and bugs will get reported into Github Issues. Bug Repo
 
 Each bug needs to be reviewed and reported, in order to keep an easy workflow we have develop a diagram:
 
-![](Diagram Goes here)
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/QA_Workflow/Reporting%20Workflow.png)
 
 * **Bug Fixing**
 

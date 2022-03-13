@@ -113,7 +113,7 @@ The tool to report bugs will be Github Issues. To report a bug we need to use th
 
 * **Labels**
 
-![](Label image goes here)
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/QA_Workflow/BugLabels.png)
 
 * **Graphical:** Graphical bug
 

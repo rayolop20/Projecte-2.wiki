@@ -23,7 +23,6 @@
 * **Testing and Reporting Workflow**
 * **Bug Fixing**
 * **Reporting Bugs**
-* **Template**
 * **Labels**
 
 [**Process for Quality Assurance and Quality Testing**](https://github.com/rayolop20/Projecte-2/wiki/QA-Workflow#process-for-quality-assurance-and-quality-testing)
@@ -111,10 +110,6 @@ Bug fixing commits will occur in the Bug-Fix Branch. After all bugs have been ad
 * **Reporting Bugs**
 
 The tool to report bugs will be Github Issues. To report a bug we need to use the green button "New Issue" and fill the template with the proper information, describing everything needed to know about the bug. If necessary an extra label can be added to an issue, providing important information related to the bug.
-
-* **Template**
-
-![](Template image goes here)
 
 * **Labels**
 

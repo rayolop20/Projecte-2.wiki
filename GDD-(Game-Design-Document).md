@@ -8,6 +8,9 @@
 
 -Progression
 
+![Game Pilars](https://user-images.githubusercontent.com/79161216/158067186-393ab048-537e-45cd-a9de-c832c5548496.png)
+
+
 #   Narrative Structure
 
 The story is set in the 1st World War, in the western front. A squad of elite aly soldiers from the great war have been sent to a castle in search of a powerful german commander and his special parapsycological team, the "Paranormale Truppen" that is apparently preparing a powerful weapon to turn the tides of the war. The soldiers, not aware of the magic loop that cursed the castle and the nightmarish creatures born out of it, fell into a trap, getting captured and sent to the castle dungeon. Only with the spare ammo that they got left, they will have to scape the dungeon fighting all sorts of monsters to discover the truth of the castle and break the curse. 

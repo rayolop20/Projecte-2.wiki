@@ -30,6 +30,8 @@ The squad is made out of soldiers from all around the world with their own uniqu
 
 Team members can die, but the player is given the choice of reviving a team member with dark magic with the cost of making them demi-human.
 
+Exploring will lead our characters to chests full of treasures and useful items.
+
 The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences. This means that when the loop restarts after all the characters die, they will keep some key elements, like knowledge on how to face different challenges, special skills and items they discoverd that they can use when restarting the loop (if they want). 
 
 the turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle.

@@ -38,6 +38,7 @@ This creatures will enhance the lore of the game.
 ### **Characters**
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81%203.png)
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81%201.png)
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81.png)
 ### **Scenarios**
 
 Our scenario is set in an abandoned castle, consisting of a prision, the main castle and a cursed tower. Our tiles take dark brown and grey colors, including dark and lighter blues, the whole scene uses a low light environment to maintain the darkness mistery. The scene will also add destroyed backgrounds.

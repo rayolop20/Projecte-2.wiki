@@ -50,6 +50,10 @@ To emphasize the exploring sense in this game we will obscure the zones that hav
 
 ### **Scale**
 
+In general, the whole environment will be scaled in 32x32 tiles. On the other hand, objects and other game elements are made separately and will be scaled according to the map we create.
+
+The proportions in our game do not intent to follow accurate realistic level of detail. That being the case, the intention will be to to adapt the map and characters for an optimal and clear look. Consequently, the player and enemies size will vary depending on the situation, as being in combat and changing the perspective will require to increase their size for visual clearance. 
+
 ## **Color Palettes**
 
 The first thing we need are color palettes.

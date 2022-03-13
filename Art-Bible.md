@@ -2,6 +2,8 @@
 
 [**References**]()
 
+Our main artistic reference is Blasphemous. We have also explored other games to seek for more references that could be useful for our videogame. Many of our artistic references come from The last faith (Dark gothic metroidvania) and Castelvania. Other references for our game with less artitstic impact have been Dark Souls and Bloodborne.
+
 [**Art Style**]()
 
   * [**Characters**]()

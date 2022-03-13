@@ -340,4 +340,8 @@ XML structure example:
 </player>
 
 ```
+# UML
+The UML Diagram flow for our project that shows a gerneral overview of the structure of the code. This UML is an early structure and it is subject to future changes as we expand the project and the code.
+![UML](https://user-images.githubusercontent.com/79161220/158042018-274396f8-004e-46f2-a7ad-42d5378d37a9.png)
 
+```UML Diagram Flow ``` 

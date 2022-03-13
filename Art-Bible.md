@@ -44,7 +44,9 @@ Taking into account the amount of time and the artistic style of pixel art, and 
 
 ### **Camera**
 
-The camera angle is a top-down perspective while moving around the world, the perspective will only change during combats in a 2D Pokemon battle style.
+The camera angle is a top-down perspective fixed in the room, this perspective will be used while the player is moving and exploring the world, the perspective will only change during combats in a 2D Pokemon battle style. The vision of the player will be a whole room, therefore the player will be allowed to observe everything that happens in that room.
+
+To emphasize the exploring sense in this game we will obscure the zones that have not been explored yet, consequently there will be no minimap as it is not a needed element.
 
 ### **Scale**
 

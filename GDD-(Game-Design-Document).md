@@ -91,6 +91,7 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. I'll cover you: Protects one specific member of the party, recieving aall of his/her damage.
     4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
 
+
 * Italian Arditti: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
 
  * Stats and weapons
@@ -218,6 +219,7 @@ Being resistant means -50% damage dealt by our characters.
    * Fight for me, love: Controls one of our characters to fight us, can come back if our characters substracts 50% of his/her health bar. 
    * Drink blood and I'll be yours: Puts a curse into a soldier (-25% damage). 
 
+
 *Friedrich Von Kryptoleg
 
  *  Last boss. The one that started it all, the most powerful being in the castle, he can control space and time. 
@@ -236,13 +238,33 @@ Being resistant means -50% damage dealt by our characters.
    * You are nothing: Debuffs a party member, taking out his items and pasive skills for two rounds. 
 
 # Maps
-We are going to make three different levels with many paths to follow (although the end of the level will always remain the same).
+* We are going to make four different levels. To understand how the map works:
+ 
+ 1. The grey rectangles are walls.
+ 2. The little brown and dark grey rectangles represent doors, they can or cannot be locked.
+ 3. Stars represent treasures or important Items.
+ 4. Red triangles are deadly traps.
+ 5. Grey squares witha red triangle are the switches to turn the trap off.
+ 6. The big brown rectangles are shops and upgrade places.
+ 7: Diamonds are bosses or tough fights.
+ 8. Red rectangles are exits
+ 9. French soldier, important quest.
 
-The Dungeon is going to be a tutorial area where the basis of the gameplay are going to be stablished.
+* The Dungeon is going to be a tutorial area where the basis of the gameplay are going to be stablished.
 
-The castle will be the second area and will be the one where players discover with more depth how the game works, exploring, fighting multiple enemies and finding npcs
+![Dungeon](https://user-images.githubusercontent.com/79161216/158062838-f0e5a1d7-579e-4ef4-b66c-3a9f7c124e92.png)
 
-The cursed tower will be the last and most demandindg part of the game, where it's asumed that the player knows how to properly play the game and is prepared to face multiple challenges.
+* The castle will be the second area and will be the one where players discover with more depth how the game works, exploring, fighting multiple enemies and finding npcs. Most of the areas will be explored.
+
+![Castle](https://user-images.githubusercontent.com/79161216/158062899-8c1b36c6-2364-4333-b376-62d002de6133.png)
+
+* The cursed tower will be the last and most demandindg part of the game, where it's asumed that the player knows how to properly play the game and is prepared to face multiple challenges.
+
+![Cursed Tower](https://user-images.githubusercontent.com/79161216/158062911-eac31ba4-475c-46ec-a48e-b93c2496190e.png)
+
+*The Limbo, or purgatory is a special place that works as a hall and save room for the player. There they will be able to upgrade, buy and other actions to make the soldiers stronger with the items and experience they acquired. 
+
+![Limbo](https://user-images.githubusercontent.com/79161216/158062985-b6d4eca5-e7d7-48e7-8c56-4a4d3c214b56.png)
 
 # Units
 
@@ -257,10 +279,12 @@ Mid fights, enemies will act in diferent ways depending on how we fought, making
 
 * The Dungeon will have different cells and some traps to show the player how to explore and avoid enviromental threads.
 
-* The  castle will be a more refined place with a main hall that leads to three routs all of them with different challenges.
-  * The right direction will have three more different paths in which the player will have to choose correctly depending on what they answer a statue to succed. 
-  * The front direcion will be going to the stairs, where they'll mainly fight vampires and zombies. 
-  * Finally, the left direction will bring them to the library where they'll have two more directions to follow, one that leads to a secret path with a misterious item and another full of traps and treasures.
+* The  castle will be a more refined place with a main hall that leads to three routs all of them with different challenges. There will be three different routes, they are not places to choose as the game will force the player to go to all the routs for the sake of finding the keys that block different paths. The castle will be longest and the level with more variety, not only in combats but in scenarios (library, garden, superior floor...). 
+
+* The cursed tower is a fight rush where our characters will use all of what they've learned and discovered to fight a final wave of enemies. The characters will go up in the tower to fight the next wave of enemies, but between there will be a safe room with some resources. The final level willl be the boss. For each fight and level, the apparence of the level will change.
+
+*There is an extra place called Limbo or purgatory, where the characters go if they all die. There, they will be able to upgrade their weapons with the items they found as well as buying and getting different equipment for their journey. 
+
 
 # Items Stats
 
@@ -297,7 +321,9 @@ Every quest given by an NPC, or a playable character, will be mostly simple, wit
 
 Example: In the beggining of the castle stage there will be an npc that will ask our team to search for an specific item with  a bague direction. The player will be able to go for that item and bring it to the npc i the same location that we found it, then he will give us a reward.
 
-Important Quest: there will be a special quest where we will find the french soldier before a hard fight, he will ask us to join the party, if we say yes we will have to leave one soldier and replace it with the french soldier (the one removed won't be lost). He is a very strong character but has a catch, he will be stealing resources (money) from us. If the player sees that something is wrong with him, there will be a point where he will ask the player to go on different paths to avoid traps, if we go on a different direction than the one he asked, we will find him and a secret room with treasures and the gold he stole. We can spare him and take some of the treasures or we can kill him (mini boss) and take all of the treasure. If we follow his instructions and don't find the secret room he will keep working for us at the cost of a greater loss of money. In that point we will be able to kill him and take back what he took, but the player will earn much less than the treasures hidden in the secret room. 
+The castle will have a quest to progress based on locked doors and traps. The player will have to investigate the three main paths in order to start ptrogressing. The left path should be the first to be visited, it will have traps and the trap switch in the end. As long as a secret room protected by some monsters. After the traps are disabled and the key to F1 right is found, the player will have to proceed to the right room in first floor. There, they will face some enemies and get the key to the library, the left room in the main hall. There, they will fight the boss of the area, that has the key to exit the level. There will be three different special rooms with treasures, two of them are discovered by exploring and the tgird one by completeng the side quest explained below.
+
+Important Side Quest: there will be a special quest where we will find the french soldier before a hard fight, he will ask us to join the party, if we say yes we will have to leave one soldier and replace it with the french soldier (the one removed won't be lost). He is a very strong character but has a catch, he will be stealing resources (money) from us. If the player sees that something is wrong with him, there will be a point where he will ask the player to go on different paths to avoid traps, if we go on a different direction than the one he asked, we will find him and a secret room with treasures and the gold he stole. We can spare him and take some of the treasures or we can kill him (mini boss) and take all of the treasure. If we follow his instructions and don't find the secret room he will keep working for us at the cost of a greater loss of money. In that point we will be able to kill him and take back what he took, but the player will earn much less than the treasures hidden in the secret room. 
 
 Puzzles are very simple,  just traps with buttons on a secret spot that we will have to find. 
 

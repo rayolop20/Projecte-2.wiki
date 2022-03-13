@@ -16,8 +16,6 @@
 
 [**Color Palettes**]()
 
-  * [**Visual Hierarchy**]()
-
 [**Technical Guidelines**]()
 
   * [**Exporting**]()
@@ -61,8 +59,6 @@ The first thing we need are color palettes.
 **Scenario Color Palette:**
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/Color%20Palette.png)
-
-### **Visual Hierarchy**
 
 ## **Technical Guidelines**
 

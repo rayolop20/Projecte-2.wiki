@@ -44,6 +44,10 @@ However, there will also be different creatures that will enhance the lore of th
 
 ## **Color Palettes**
 
-
+### **Visual Hierarchy**
 
 ## **Technical Guidelines**
+
+### **Exporting**
+
+### **Tools**

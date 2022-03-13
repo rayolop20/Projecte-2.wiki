@@ -48,9 +48,9 @@ There are different types of attacks and enemies can be more or less resistant t
 Enemies hit hard, but with the right strategies and exploration, the player will be able to overcome every challenge if he is determined to do it.
 
 
-###  Soldiers
+## Soldiers
 
-* **Russian Sniper**: She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
+### **Russian Sniper**: She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
 
  * Stats and weapons
   * 50 Health
@@ -64,7 +64,7 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Bandage and medicines: 40% of the health bar resored (20% mana)
     4. Relaxing vapors: Gradualy heals the party (5% each turn) (30% mana)
 
-* **French trench rusher**: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
+### **French trench rusher**: A fast rusher that attacks fast and avoids slow enemies, he doesn't have much health but his speed makes him very hard to hit. He uses a trench dagger (Clous Français) and a little revolver Saint-Étienne. He can become a great damage dealer. But careful he won't fight for free.
 
  * Stats and weapons
   * 50 Health
@@ -77,7 +77,7 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Fraternité: Boosts party damage 30% (-60% mana)
     4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
 
-* **British infantry soldier**: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
+### **British infantry soldier**: He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
 
  * Stats and weapons
   * 75 Health
@@ -92,7 +92,7 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
 
 
-* **Italian Arditti**: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
+### **Italian Arditti**: A rusher like a french soldier but less powerful for the sake of buff and debuff skills. He is a corageous fighter that uses the vilar perosa smg to rush the enemy. He can also use a carcano rifle to keep a little bit of distance, inspirating the team and spreading terror in the enemies.
 
  * Stats and weapons
   * 50 Health
@@ -106,7 +106,7 @@ Enemies hit hard, but with the right strategies and exploration, the player will
     3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff (70% mana)
     4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team. (40% mana)
 
-* **American dogmaster**: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
+###  **American dogmaster**: A experienced dog trainer that can use stubby (his dog) to attack or expose the enemies weak points. he can also deal a good amount of damage with his BAR if you prepare it properly. His dog can inspire the team. 
 
  * Stats and weapons
   * 40 Health
@@ -114,20 +114,20 @@ Enemies hit hard, but with the right strategies and exploration, the player will
   * BAR: 15 damage (multiple enemies, only 4 turns) (+35% mana)
   *Stubby (standard bite): 20 damage (+35% mana)
 
-  * Special Skills
+ * Special Skills
     1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage (40% mana)
     2. Search buddy: Stubby shows weak points. A specific enemy has a general defense debuff 30%. (50% mana)
     3. Don't shoot, let them burn: Puts a bite-activated flamethrower on stubby, makes 10 damage to all enemies + 10 damage in the next 3 rounds. 
        (-80% mana)
     4. Bring him back boy!: Saves a party member from death, only one use. (100% mana)
 
-###  Enemies and Bosses
+## Enemies and Bosses
 
 Being very weak means the attack of our characters deals +100% damage to them.
 Being weak means a 50% more damage dealt by our characters.
 Being resistant means -50% damage dealt by our characters.
 
-* **Zombie**
+### **Zombie**
 
   * The most basic enemy. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemie.
 
@@ -140,7 +140,7 @@ Being resistant means -50% damage dealt by our characters.
     2. weak to: sniper shots (50% more damage), blood magic.
     3. Resisant to: Poison.
 
-* **Vampire**
+### **Vampire**
 
   *  A immortal but not invincible enemy. Won't usualy fight with others of his kind unless a more powerful vampire calls him.
 
@@ -152,7 +152,7 @@ Being resistant means -50% damage dealt by our characters.
     2.  Resistant to: Blood magic.
 
 
-* **Licanthrope**
+### **Licanthrope**
 
   *  Uncontrolable beast that once was a human. Very fast and strong. Will always fight alone
 
@@ -164,7 +164,7 @@ Being resistant means -50% damage dealt by our characters.
     2.  Weak to: Fire, arcane magic.
     3. Resistant to: poison, blood magic.
 
-* **Skeleton**
+### **Skeleton**
 
   *  A human that died long ago, returned from death and controled by the evil loop to fight all of the humans that enter it. Usualy fights in groups.
 
@@ -175,7 +175,7 @@ Being resistant means -50% damage dealt by our characters.
     1.  Weak to: Arcane magic.
     2.  Resistant to: poison, blood magic.
 
-* **Corrupted soldiers**
+### **Corrupted soldiers**
 
   *  Soldiers that sucumbed to the power of the artifact and the loop. Their weapons are stronger but they will die easily
 
@@ -186,7 +186,7 @@ Being resistant means -50% damage dealt by our characters.
     1.  Weak to: blood magic, poison
     2.  Resistant to: arcane magic, fire
 
-* **Dungeon Dweller**
+### **Dungeon Dweller**
 
   *  The first boss, the first great wall our characters will have to face. Can revive his fallen undead soldiers and inspire them
 
@@ -202,7 +202,7 @@ Being resistant means -50% damage dealt by our characters.
    * Rise Soldiers!: He can revive undead soldiers to help him. They'll deal 50% more damage after being revived for two rounds.
 
 
-* **Countess**
+### **Countess**
 
   *  Second boss. the countess of the castle a very powerful vampire very skilled on the use of blood magic. can seduce our characters to fight with her.
      Has two vampires in form of bats to help her avoid damage, they are a part of her. 
@@ -220,7 +220,7 @@ Being resistant means -50% damage dealt by our characters.
    * Drink blood and I'll be yours: Puts a curse into a soldier (-25% damage). 
 
 
-* **Friedrich Von Kryptoleg**
+###  **Friedrich Von Kryptoleg**
 
  *  Last boss. The one that started it all, the most powerful being in the castle, he can control space and time. 
 

@@ -36,6 +36,8 @@ This creatures will enhance the lore of the game.
 
 ### **Scenarios**
 
+Our scenario is set in an abandoned castle, consisting of a prision, the main castle and a cursed tower. Our tiles take dark brown and grey colors, including dark and lighter blues, the whole scene uses a low light environment to maintain the darkness mistery. The scene will also add destroyed backgrounds.
+
 ### **Level of detail**
 
 ### **Camera**
@@ -43,6 +45,8 @@ This creatures will enhance the lore of the game.
 ### **Scale**
 
 ## **Color Palettes**
+
+![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/Color%20Palette.png)
 
 ### **Visual Hierarchy**
 

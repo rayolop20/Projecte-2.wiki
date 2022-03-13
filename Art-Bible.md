@@ -36,9 +36,15 @@ Our predetermined units will use militar outfits representing each country invol
 This creatures will enhance the lore of the game.
 
 ### **Characters**
+
+Character concept art:
+
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81%203.png)
+
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81%201.png)
+
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81.png)
+
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/characters/%E6%9C%AA%E5%91%BD%E5%90%8D%E4%BD%9C%E5%93%81%202.png)
 ### **Scenarios**
 

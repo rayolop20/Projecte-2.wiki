@@ -50,7 +50,7 @@ Taking into account the amount of time and the artistic style of pixel art, and 
 
 The first thing we need are color palettes.
 
-Scenario Color Palette:
+**Scenario Color Palette:**
 
 ![](https://github.com/rayolop20/Projecte-2/blob/main/Docs/Wiki_Files/Art_Bible/Color%20Palette.png)
 

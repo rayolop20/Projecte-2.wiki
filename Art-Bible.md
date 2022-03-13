@@ -62,6 +62,14 @@ The first thing we need are color palettes.
 
 ## **Technical Guidelines**
 
+In this section we will write the rules of exporting and the tools that will be used for production.
+
 ### **Exporting**
 
+All art files will be exported in .png format. This format meets the needs for our videogame implementation.
+
 ### **Tools**
+
+List of tool used:
+
+Photoshop: Will be our main tool to edit and create the concept art.

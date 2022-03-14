@@ -65,5 +65,10 @@ There are five main scenarios where the ambience of the game audio changes.
 The sound effects intensity will be in a scale of 0 to 10.
 
 ## Technology
+All edition will be made with Audacity and all tracks and sounds will be in MP3 format.
 
 ## Naming Conventions
+For the naming conventions will use the same template for all audio files, lowercase and underscores. Example: music_tutorial
+
+## Music License
+Music developed by Feliyan Studios. Link to his website: [www.fesliyanstudios.com](https://www.fesliyanstudios.com)

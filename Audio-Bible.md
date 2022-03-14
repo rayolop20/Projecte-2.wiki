@@ -10,7 +10,7 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 * [Instrumentation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
-* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
+* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#recordingengineering-philosophy)
 
 * [Implementation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#implementation)
 
@@ -22,7 +22,7 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 * [Sound Classification](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-classification)
 
-* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation-1)
+* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#recordingengineering-philosophy-1)
 
 * [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 

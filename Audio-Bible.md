@@ -12,19 +12,25 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 * [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation)
 
+* [Implementation](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#implementation)
+
 * [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range)
 
 [**Sound Effects**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-effects)
 
 * [Ambience](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#ambience)
 
-* [Sound Palette](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-palette)
+* [Sound Classification](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#sound-classification)
+
+* [Recording/Engineering Philosophy](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#instrumentation-1)
 
 * [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
 [**Technology**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
 [**Naming Conventions**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#naming-conventions)
+
+[**Music License**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#music-license)
 
 
 ## Audio Pillars
@@ -35,6 +41,8 @@ Since Bood War is based on games like Castlevania and Blasphemous we've chosen s
 * Adventurous
 
 ## Music
+
+### Style
 For the game music we'll use a chiptune music divided into two styles, a slower and darker tone for the exploration segments and another tone faster and more energetic for combat.
 
 ### Instrumentation
@@ -59,7 +67,16 @@ There are five main scenarios where the ambience of the game audio changes.
 * Fighting: The ambience when the player fights is intense and energetic.
 * Boss fight: Similar to the fighting ambience but has more intensity.
 
-### Sound Palette
+### Sound Classication
+This is the list of the game sound effects clasification:
+* Menus
+* Game World
+* Battle
+* Dialogue 
+* Events
+
+### Recording/Engineering Philosophy
+All extra sound making will be developed using Famitracker.
 
 ### Dynamic Range
 The sound effects intensity will be in a scale of 0 to 10.

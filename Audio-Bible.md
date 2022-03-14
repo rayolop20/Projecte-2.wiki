@@ -26,6 +26,8 @@ This is the Audio Bible of Blood War, a gothic 2D RPG roguelike with dynamic tur
 
 * [Dynamic Range](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
+[**Audio Usage**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#audio-usage)
+
 [**Technology**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#dynamic-range-1)
 
 [**Naming Conventions**](https://github.com/rayolop20/Projecte-2/wiki/Audio-Bible#naming-conventions)
@@ -80,6 +82,9 @@ All extra sound making will be developed using Famitracker.
 
 ### Dynamic Range
 The sound effects intensity will be in a scale of 0 to 10.
+
+## Audio Usage
+This is a list of all tracks and sounds used on the game (when we decide wich tracks and sounds will use we'll put links to the audio files in the project)
 
 ## Technology
 All edition will be made with Audacity and all tracks and sounds will be in MP3 format.

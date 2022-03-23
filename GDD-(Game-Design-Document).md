@@ -31,13 +31,17 @@ As a consequence of the base plot being an excuse for our characters to have an 
 
 The squad is made out of soldiers from all around the world with their own unique skills, the player will have to be smart and use them properly in order to make the squad survive the all the monsters and deadly traps they'll have to face. 
 
-Team members can die, but the player is given the choice of reviving a team member with dark magic with the cost of making them demi-human.
+Team members can die, and they won't come back until the whole team is killed and the loop restarts.
 
 Exploring will lead our characters to chests full of treasures and useful items.
 
 The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences. This means that when the loop restarts after all the characters die, they will keep some key elements, like knowledge on how to face different challenges, special skills and items they discoverd that they can use when restarting the loop (if they want). 
 
-The turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle. Each attack gives the character making it some mana that he could use for a special skill or just save for later. Special skills are involved with qte, forcing the player to be aware all the time, even in the time of combat. Enemies can make the soldiers enter alterate states were they are weaker or loose health progresively, we can use items to fix that. Every character has a role in combat that the player will have to use wisely to succeed. Healers, dps, tanks... In the party there are characters with these roles but it will depend on the player how effective they are with their role. 
+The turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle. Each attack gives the character making it some mana that he could use for a special skill or just save for later for a more powerful skill. Special skills are involved with qte, forcing the player to be aware all the time, even in the time of combat. Enemies can make the soldiers enter alterate states were they are weaker or loose health progresively, we can use items to fix that. Every character has a role in combat that the player will have to use wisely to succeed. Healers, dps, tanks... In the party there are characters with these roles but it will depend on the player how effective they are with their role. 
+
+Standard attacks also have the speed stat that rises the chance of making a second hit to the enemy. 
+
+Each attack gives the character making it some mana that he could use for a special skill or just save for later for a more powerful skill. Each skill requires a qte that depending on how well it's made, the skill will be more or less effective. 
 
 the way the turns work is random,the simple version is based on a soldier makes his move, then a monster then a soldier etc.
 
@@ -50,7 +54,7 @@ Our characters have Attack, Health points, speed and mana.
  * Speed gives our characters a chance to hit twice the enemy they chose to attack.
  * Mana is the energy they need to use some of their special skills. Every character has 100 mana
 
-There are different types of attacks and enemies can be more or less resistant to them. Our party, made out of 4 members, will have to be made out of a good variety of characters so that the team can always have a good offensive power. There will be a support class that will heal others and have less firepower, others will be more defense focused, being soldiers that can take a lot of damage and deal a good amount of focused damage as well. Finaly there will be a fighting-focused type of soldier that will have different ways of fighting many types of enemies. Each type of soldier is recognised by it's nation.
+There are different types of attacks and enemies can be more or less resistant to them. Our party, made out of 3 members, will have to be made out of a good variety of characters so that the team can always have a good offensive power. There will be a support class that will heal others and have less firepower, others will be more defense focused, being soldiers that can take a lot of damage and deal a good amount of focused damage as well. Finaly there will be a fighting-focused type of soldier that will have different ways of fighting many types of enemies. Each type of soldier is recognised by it's nation.
 
 Enemies hit hard, but with the right strategies and exploration, the player will be able to overcome every challenge if he is determined to do it.
 
@@ -142,7 +146,7 @@ Being resistant means -50% damage dealt by our characters.
 
   * The most basic enemy. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemie.
 
-   * 35 Health
+   * 60 Health
    * 10 damage
    * 10 speed
    *can posion the soldiers.
@@ -155,9 +159,9 @@ Being resistant means -50% damage dealt by our characters.
 
   *  A immortal but not invincible enemy. Won't usualy fight with others of his kind unless a more powerful vampire calls him.
 
-   * 65 health
+   * 90 health
    * 20 damage
-   * 30 speed
+   * 20 speed
 
     1.  Weak to: Fire, poison.
     2.  Resistant to: Blood magic.
@@ -167,9 +171,9 @@ Being resistant means -50% damage dealt by our characters.
 
   *  Uncontrolable beast that once was a human. Very fast and strong. Will always fight alone
 
-   * 80 health
+   * 120 health
    * 30 damage
-   * 40 speed
+   * 30 speed
 
     1. Very weak to: Silver bullets, will die instantly when used against him.
     2.  Weak to: Fire, arcane magic.
@@ -179,7 +183,7 @@ Being resistant means -50% damage dealt by our characters.
 
   *  A human that died long ago, returned from death and controled by the evil loop to fight all of the humans that enter it. Usualy fights in groups.
 
-   * 40 health
+   * 75 health
    * 20 damage
    * 15 speed
 
@@ -190,9 +194,9 @@ Being resistant means -50% damage dealt by our characters.
 
   *  Soldiers that sucumbed to the power of the artifact and the loop. Their weapons are stronger but they will die easily
 
-   * 20 health
+   * 60 health
    * 25 damage
-   * 40 speed
+   * 35 speed
 
     1.  Weak to: blood magic, poison
     2.  Resistant to: arcane magic, fire
@@ -201,9 +205,9 @@ Being resistant means -50% damage dealt by our characters.
 
   *  The first boss, the first great wall our characters will have to face. Can revive his fallen undead soldiers and inspire them
 
-   * 150 health
+   * 200 health
    * 30 damage
-   * 25 speed
+   * 10 speed
 
     1. Weak to: fire
     2.  Resistant to: arcane magic, poison
@@ -218,9 +222,9 @@ Being resistant means -50% damage dealt by our characters.
   *  Second boss. the countess of the castle a very powerful vampire very skilled on the use of blood magic. can seduce our characters to fight with her.
      Has two vampires in form of bats to help her avoid damage, they are a part of her. 
 
-   * 170 health
+   * 220 health
    * 30 damage
-   * 50 speed
+   * 40 speed
 
     1.  Weak to: fire, poison
     2.  Resistant to: arcane magic, blood magic (immune)
@@ -235,9 +239,9 @@ Being resistant means -50% damage dealt by our characters.
 
  *  Last boss. The one that started it all, the most powerful being in the castle, he can control space and time. 
 
-   *  250 health
+   *  320 health
    *  40 damage
-   *  50 speed
+   *  35 speed
 
     1. Weak to: arcane magic
     2. Resistant to: blood magic, fire, posion
@@ -329,6 +333,8 @@ For now items will act as buffs or different kinds of consumables for our charac
 Quests will be based on treasure hunting and NPC interactions (without counting the main quest of breaking the time loop).
 
 Every quest given by an NPC, or a playable character, will be mostly simple, with an objective and an award. 
+
+In the first area, the dungeon, there will be two NPCs that will lead the team to a treasure. First you have to talk to one trapped behind a trap that will tell the team to visit another npc past the boss. this one will give the team a key that they will be able to use with a door that goes to a treasure chamber. 
 
 Example: In the beggining of the castle stage there will be an npc that will ask our team to search for an specific item with  a bague direction. The player will be able to go for that item and bring it to the npc i the same location that we found it, then he will give us a reward.
 

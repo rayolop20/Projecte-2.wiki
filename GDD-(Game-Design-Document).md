@@ -33,7 +33,7 @@ The squad is made out of soldiers from all around the world with their own uniqu
 
 Team members can die, and they won't come back until the whole team is killed and the loop restarts.
 
-Exploring will lead our characters to chests full of treasures and useful items.
+Exploring will lead our characters to chests full of treasures and useful items. Through the level there are many chests with items that the characters can use to progress and become stronger. Some are scripted others are randomized. 
 
 The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences. This means that when the loop restarts after all the characters die, they will keep some key elements, like knowledge on how to face different challenges, special skills and items they discoverd that they can use when restarting the loop (if they want). 
 

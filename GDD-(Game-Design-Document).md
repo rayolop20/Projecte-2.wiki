@@ -37,7 +37,9 @@ Exploring will lead our characters to chests full of treasures and useful items.
 
 The magic loop makes our soldiers come back right were they began if the entire squad is killed off but with some skills and memories from past experiences. This means that when the loop restarts after all the characters die, they will keep some key elements, like knowledge on how to face different challenges, special skills and items they discoverd that they can use when restarting the loop (if they want). 
 
-the turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle.
+The turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle. Each attack gives the character making it some mana that he could use for a special skill or just save for later. Special skills are involved with qte, forcing the player to be aware all the time, even in the time of combat. Enemies can make the soldiers enter alterate states were they are weaker or loose health progresively, we can use items to fix that. Every character has a role in combat that the player will have to use wisely to succeed. Healers, dps, tanks... In the party there are characters with these roles but it will depend on the player how effective they are with their role. 
+
+the way the turns work is random,the simple version is based on a soldier makes his move, then a monster then a soldier etc.
 
 In each combat, the player can choose between fighting, fleeing (which has limited uses and then strong penalties for the player), using a special skill or using an Item. 
 
@@ -45,7 +47,7 @@ Our characters have Attack, Health points, speed and mana.
 
  * Attack stands for the damage dealt with a standard attack.
  * Health points stands for the amount of damage our characters can take before dying
- * Speed helps our characters dodge attacks and avoid damage, the higher it is, the easier they can dodge an attack. 
+ * Speed gives our characters a chance to hit twice the enemy they chose to attack.
  * Mana is the energy they need to use some of their special skills. Every character has 100 mana
 
 There are different types of attacks and enemies can be more or less resistant to them. Our party, made out of 4 members, will have to be made out of a good variety of characters so that the team can always have a good offensive power. There will be a support class that will heal others and have less firepower, others will be more defense focused, being soldiers that can take a lot of damage and deal a good amount of focused damage as well. Finaly there will be a fighting-focused type of soldier that will have different ways of fighting many types of enemies. Each type of soldier is recognised by it's nation.
@@ -61,15 +63,14 @@ She is a experienced scout with healing knowledge, she is the soldier with the l
 
  * Stats and weapons
   * 50 Health
-  * 25 speed
-  * Mosin-Nagant: 45 damage, needs one turn to reload each shot. (+25% mana if used)
+  * Mosin-Nagant: 45 damage, needs one turn to reload each shot. (+25% mana if used), 5 speed
+  * Revolver nagant: 12 damage (+20 mana if used), 10 speed.
 
 
   * Special Skills
     1. Focus: 25% damage buff (20% mana)
-    2. K projectile: +100% damage against bosses (50% mana)
-    3. Bandage and medicines: 40% of the health bar resored (20% mana)
-    4. Relaxing vapors: Gradualy heals the party (5% each turn) (30% mana)
+    2. Bandage and medicines: 40% of the health bar resored (20% mana)
+
 
 ### **French trench rusher**: 
 
@@ -78,13 +79,12 @@ A fast rusher that attacks fast and avoids slow enemies, he doesn't have much he
  * Stats and weapons
   * 50 Health
   * 60 speed
-  * Clous Français and Revolver: 35 Damage (+50 % mana if used)
+  * Clous Français 20 damage, 20 speed (+35 % mana if used)
+  * Revolver: 35 Damage, 15 speed (+45 % mana if used)
 
  * Special Skills
-    1. War Frenzy: 100% more speed, 100% more damage, -50% of health. 
-    2. "Ils ne passeront pas": Takes out a chauchat lmg, deals 50 damage to all the enemies in two rounds (only three uses in a game)
-    3. Fraternité: Boosts party damage 30% (-60% mana)
-    4. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
+    1. "Ils ne passeront pas": Takes out a chauchat lmg, deals 50 damage to all the enemies in two rounds (only three uses in a game)
+    2. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
 
 ### **British infantry soldier**:
 
@@ -93,14 +93,12 @@ He is the most balanced soldier, you can choose to make him a vanguard soldier w
  * Stats and weapons
   * 75 Health
   * 40 speed
-  * Lee enfield: 20 damage, +10 speed (+ 20% mana if used)
-  * Lewis Machine gun: 12 damage, -10 speed (multiple enemies) (+30% mana if used)
+  * Lee enfield: 20 damage, 15 speed (+ 20% mana if used)
+  * Lewis Machine gun: 12 damage, 5 speed (3 enemies) (+30% mana if used)
 
   * Special Skills
-    1. For the King: +50% damage and +10% health to the team. (70% mana)
-    2. Hold this line!: Adds extended mag to his lewis lmg. The next time he uses it, the damage will be doubled. (70% mana)
-    3. I'll cover you: Protects one specific member of the party, recieving aall of his/her damage.
-    4. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
+    1. I'll cover you: Protects one specific member of the party, recieving all of his/her damage.
+    2. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
 
 
 ### **Italian Arditti**: 
@@ -110,14 +108,13 @@ A rusher like a french soldier but less powerful for the sake of buff and debuff
  * Stats and weapons
   * 50 Health
   * 50 speed
-  * Vilar perosa: 10 damage (affects groups of enemies) (+30% mana)
-  * Carcano rifle: 15 damage (one enemy) (+40% mana)
+  * Vilar perosa: 10 damage, 15 speed (affects two enemies) (+30% mana)
+  * Carcano rifle: 15 damage, 10 speed (one enemy) (+40% mana)
 
   * Special Skills
-    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. 50% more damage (80% mana)
-    2. A la vittoria o tutti accopatti: 200% more damage for the whole team for a round, when the round ends, they'll have a general 25% debuff.
-    3. Oxid bullet: He shots a debuffing carcano bullet. The enemy hit has a -50% speed debuff (70% mana)
-    4. Pistola lanciarazzi: Shots a flare gun that enlightens their position: +10% damage for the team. (40% mana)
+    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. +50% health (80% mana)
+    2. A la vittoria o tutti accopatti: 200% more damage for the team for a round, when the round ends, they'll have a general 25% debuff. (70% mana) 
+
 
 ###  **American dogmaster**: 
 
@@ -126,15 +123,14 @@ A experienced dog trainer that can use stubby (his dog) to attack or expose the 
  * Stats and weapons
   * 40 Health
   * 50 speed
-  * BAR: 15 damage (multiple enemies, only 4 turns) (+35% mana)
-  *Stubby (standard bite): 20 damage (+35% mana)
+  * BAR: 15 damage, 5 speed (three enemies, only 4 turns) (+35% mana)
+  *Stubby: 20 damage, 15 speed (+35% mana)
 
  * Special Skills
     1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage (40% mana)
-    2. Search buddy: Stubby shows weak points. A specific enemy has a general defense debuff 30%. (50% mana)
-    3. Don't shoot, let them burn: Puts a bite-activated flamethrower on stubby, makes 10 damage to all enemies + 10 damage in the next 3 rounds. 
+    2. Don't shoot, let them burn: Puts a bite-activated flamethrower on stubby, makes 10 damage to all enemies + 10 damage in the next 3 rounds. 
        (-80% mana)
-    4. Bring him back boy!: Saves a party member from death, only one use. (100% mana)
+  
 
 ## Enemies and Bosses
 

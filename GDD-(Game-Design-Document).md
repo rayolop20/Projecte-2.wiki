@@ -268,27 +268,34 @@ Being resistant means -50% damage dealt by our characters.
 * The Dungeon is going to be a tutorial area where the basis of the gameplay are going to be stablished.
 
  1. This is the full dungeon map
+
 ![Dungeon](https://user-images.githubusercontent.com/79161216/160344494-683c7b91-4d8a-4aeb-8980-7eccdb3d0d40.png)
 
  2. This respresents the first hallway the players explore, getting the basic combat knowledge
+
 ![Entrada mazmorra](https://user-images.githubusercontent.com/79161216/160343438-5c5a1075-5562-47e7-a705-2c5d4a6069f9.png)
 
  3. This next part is the "main hall" of the area, a large area with some hidden chests and little prison cells with treasures. HereTe player will find 
     three paths (from left to right): The boss area path, the mortal trap path and the hard fight with the new French soldier. 
+
 ![zona principal mazmorra](https://user-images.githubusercontent.com/79161216/160343874-0baef2ef-b012-4090-ad05-83f6400d1874.png)
 
  4. This area is the boss chamber
+
 ![BossMazmorra](https://user-images.githubusercontent.com/79161216/160345124-048ae7d3-8c02-4761-a281-348346b1f962.png)
 
  5. This is a more detailed view of the mortal trap hallway
+
 ![Passadís trampa](https://user-images.githubusercontent.com/79161216/160345690-d50a6936-36c7-4411-8be2-f4c7f3dd7966.png)
 
  6. This area shows how the "intense fight chamber" is. The player will count with the help of the French soldier (represented as a npc in the main hall 
     of the area. 
+
 ![Zona de combat intens](https://user-images.githubusercontent.com/79161216/160345760-c04d01c0-6e8d-440d-a432-a9d36960d618.png)
 
  7. The next areas represent three treasure chambers, the large one being the one with better items. The player will get to it after completing the 
     second questline of the area. 
+
 ![Cel·laMitjana1](https://user-images.githubusercontent.com/79161216/160346440-e6692f15-5a75-44f7-a567-7897d14208bc.png)
 ![Cel·laMitjana2](https://user-images.githubusercontent.com/79161216/160346448-339032d3-47f6-4197-8631-3cc2bc9888e6.png)
 ![CàmaraTresor](https://user-images.githubusercontent.com/79161216/160346473-df851e02-a2ab-4b2d-acd9-8b7dd6c1f3bb.png)

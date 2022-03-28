@@ -84,7 +84,6 @@ A fast rusher that attacks fast and avoids slow enemies, he doesn't have much he
 
  * Stats and weapons
   * 50 Health
-  * 60 speed
   * Clous Français 20 damage, 20 speed (+35 % mana if used)
   * Revolver: 35 Damage, 15 speed (+45 % mana if used)
 

@@ -42,14 +42,14 @@ We are a group of students from CITM and we have to make a 2D RPG for project II
 * Github: [JoanDamia](https://github.com/JoanDamia)
 
 **Miguel Rodriguez**
-* Design
+* Art
 * Github: [Bankaster](https://github.com/Bankaster)
 
 **Angel Consola**
-* UI/UX & Art
+* UI/UX
 * Github: [DarkAvanger](https://github.com/DarkAvanger)
 
 **Yunqian Ao**
-* Q&A
+* Art
 * Github: [YunqianAo](https://github.com/YunqianAo)
 

@@ -20,6 +20,8 @@ The narrative in game is mainly based on our characters exploring the castle, wh
 As a consequence of the base plot being an excuse for our characters to have an objective that can't be much interfered by too many subplots, the "complex" narrative is based on telling what happened in the castle in a organic way, with fight interactions, npcs and level elements. These details are based on the acts of the "Paranormale truppen" and how they lead them to the nightmare of the neverending loop. The commander Friedrich Von Kryptoleg studied for years the elder gods that ruled before the ones known in their time, with all the destruction from the war, he found an ancient artifact hidden in verdun fortress that works with the instructions in his ocultism books. The commander and his soldiers started investigating the artifact that worked with tortured souls and despair, the perfect ingredients while being in a war as crude and violent as this one. They activated the artifact but instead of dark soldiers controled by them, the artifact created a portal that let hundreds of dark criatures to our world as well as a magic field that traped the criatures in the castle and anyone that tried to enter it. 
 
 # Controls
+
+The game will be based on keyboard controls: 
 * -W up
 * -A left
 * -S down
@@ -96,7 +98,6 @@ He is the most balanced soldier, you can choose to make him a vanguard soldier w
 
  * Stats and weapons
   * 75 Health
-  * 40 speed
   * Lee enfield: 20 damage, 15 speed (+ 20% mana if used)
   * Lewis Machine gun: 12 damage, 5 speed (3 enemies) (+30% mana if used)
 
@@ -111,7 +112,6 @@ A rusher like a french soldier but less powerful for the sake of buff and debuff
 
  * Stats and weapons
   * 50 Health
-  * 50 speed
   * Vilar perosa: 10 damage, 15 speed (affects two enemies) (+30% mana)
   * Carcano rifle: 15 damage, 10 speed (one enemy) (+40% mana)
 
@@ -126,7 +126,6 @@ A experienced dog trainer that can use stubby (his dog) to attack or expose the 
 
  * Stats and weapons
   * 40 Health
-  * 50 speed
   * BAR: 15 damage, 5 speed (three enemies, only 4 turns) (+35% mana)
   *Stubby: 20 damage, 15 speed (+35% mana)
 

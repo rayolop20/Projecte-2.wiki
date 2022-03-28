@@ -127,7 +127,7 @@ A experienced dog trainer that can use stubby (his dog) to attack or expose the 
  * Stats and weapons
   * 40 Health
   * BAR: 15 damage, 5 speed (three enemies, only 4 turns) (+35% mana)
-  *Stubby: 20 damage, 15 speed (+35% mana)
+  * Stubby: 20 damage, 15 speed (+35% mana)
 
  * Special Skills
     1. Good boy: Inspires and heals one member of the team. 15% health restored, 20% more damage (40% mana)

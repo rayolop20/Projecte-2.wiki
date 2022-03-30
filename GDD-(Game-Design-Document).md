@@ -13,7 +13,7 @@
 
 #   Narrative Structure
 
-The story is set in the 1st World War, in the western front. A squad of elite aly soldiers from the great war have been sent to a castle in search of a powerful german commander and his special parapsycological team, the "Paranormale Truppen" that is apparently preparing a powerful weapon to turn the tides of the war. The soldiers, not aware of the magic loop that cursed the castle and the nightmarish creatures born out of it, fell into a trap, getting captured and sent to the castle dungeon. Only with the spare ammo that they got left, they will have to scape the dungeon fighting all sorts of monsters to discover the truth of the castle and break the curse. 
+The story is set in the 1st World War, in the western front. A squad of elite aly soldiers from the great war have been sent to a castle in search of a powerful german commander and his special parapsycological team, the "Paranormale Truppen" that is apparently preparing a powerful weapon to turn the tides of the war. The soldiers, not aware of the magic loop that cursed the castle and the nightmarish creatures born out of it, fell into a trap, getting captured and sent to the castle dungeon. Only with the spare ammo that they got left, they will have to scape the dungeon fighting all sorts of monsters to discover the truth of the castle and break the curse. We will focus on The British soldier, the leader of the team, that will try to make the squad succeed and finally scape the castle. If he dies, the whole team will fall with him. 
 
 The narrative in game is mainly based on our characters exploring the castle, which is divided on three segments (with subplots for each one): The dungeon, the main castle and the cursed tower. The soldiers will experience different things depending on the paths the player chooses. In the way to the cursed tower, our soldiers will find other cursed people trapped in the loop and trying to find a way out, their destinies will be decided by our decisions. 
 
@@ -41,6 +41,8 @@ The magic loop makes our soldiers come back right were they began if the entire 
 
 The turn based combat is based on decision making, pushing the player to his limit in order to make him learn about the soldiers and the deadly beasts of the castle. Each attack gives the character making it some mana that he could use for a special skill or just save for later for a more powerful skill. Special skills are involved with qte, forcing the player to be aware all the time, even in the time of combat. Enemies can make the soldiers enter alterate states were they are weaker or loose health progresively, we can use items to fix that. Every character has a role in combat that the player will have to use wisely to succeed. Healers, dps, tanks... In the party there are characters with these roles but it will depend on the player how effective they are with their role. 
 
+There is a main character, the captain that will represent us, leading the soldiers to victory. He is a hybrid soldier, with different types of resources to aproach different fights. He is protected by the team, if he falls everyone falls with him. 
+
 Standard attacks also have the speed stat that rises the chance of making a second hit to the enemy. 
 
 Each attack gives the character making it some mana that he could use for a special skill or just save for later for a more powerful skill. Each skill requires a qte that depending on how well it's made, the skill will be more or less effective. 
@@ -63,18 +65,32 @@ Enemies hit hard, but with the right strategies and exploration, the player will
 
 ## Soldiers
 
+### **British infantry Captain, Leader**:
+
+He is the most balanced soldier and leader of the team, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
+
+ * Stats and weapons
+  * 75 Health
+  * Lee enfield: 20 damage, 15 speed (+ 20% mana if used)
+  * Lewis Machine gun: 12 damage, 5 speed (3 enemies) (+30% mana if used)
+
+  * Special Skills
+    1. I'll cover you: Protects one specific member of the party, recieving all of his/her damage.
+    2. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round during 10
+       rounds. (60% mana)
+
 ### **Russian Sniper**: 
 
 She is a experienced scout with healing knowledge, she is the soldier with the lowest health, that's why she keeps her distance with her Mosin-Nagant rifle and will need to have stronger soldiers to be her shield.
 
  * Stats and weapons
-  * 50 Health
-  * Mosin-Nagant: 45 damage, needs one turn to reload each shot. (+25% mana if used), 5 speed
+  * 45 Health
+  * Mosin-Nagant: 40 damage, needs one turn to reload each shot. (+25% mana if used), 5 speed
   * Revolver nagant: 12 damage (+20 mana if used), 10 speed.
 
 
   * Special Skills
-    1. Focus: 25% damage buff (20% mana)
+    1. Focus: 25% damage buff (20% mana, 4 turns)
     2. Bandage and medicines: 40% of the health bar resored (20% mana)
 
 
@@ -91,19 +107,6 @@ A fast rusher that attacks fast and avoids slow enemies, he doesn't have much he
     1. "Ils ne passeront pas": Takes out a chauchat lmg, deals 50 damage to all the enemies in two rounds (only three uses in a game)
     2. Décharger: Unloads all of his revolver on one enemy. Deals 75 damage. The revolver becomes useless untill the next fight. (40% mana)
 
-### **British infantry soldier**:
-
-He is the most balanced soldier, you can choose to make him a vanguard soldier with his Lee-enfield rifle and deal a decent amount of damage or make him a machinegunnner with his Lewis lmg, dealing less damage but to multiple enemies.
-
- * Stats and weapons
-  * 75 Health
-  * Lee enfield: 20 damage, 15 speed (+ 20% mana if used)
-  * Lewis Machine gun: 12 damage, 5 speed (3 enemies) (+30% mana if used)
-
-  * Special Skills
-    1. I'll cover you: Protects one specific member of the party, recieving all of his/her damage.
-    2. Poisoned bayonet: He charges with a poisoned bayonet. Deals 20 damage and poisons enemy, making them gradualy loose 2 hp per round. (60% mana)
-
 
 ### **Italian Arditti**: 
 
@@ -115,7 +118,7 @@ A rusher like a french soldier but less powerful for the sake of buff and debuff
   * Carcano rifle: 15 damage, 10 speed (one enemy) (+40% mana)
 
   * Special Skills
-    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. +50% health (80% mana)
+    1. Avanti Saboia: Puts on an armor and becomes a focus point to the enemy's attacks. +100% health (80% mana)
     2. A la vittoria o tutti accopatti: 200% more damage for the team for a round, when the round ends, they'll have a general 25% debuff. (70% mana) 
 
 

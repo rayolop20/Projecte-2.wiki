@@ -90,8 +90,8 @@ She is a experienced scout with healing knowledge, she is the soldier with the l
 
 
   * Special Skills
-    1. Focus: 25% damage buff (20% mana, 4 turns)
-    2. Bandage and medicines: 40% of the health bar resored (20% mana)
+    1. Focus: 25% damage buff (40% mana, 4 turns)
+    2. Bandage and medicines: 40% of the health bar resored (25% mana)
 
 
 ### **French trench rusher**: 

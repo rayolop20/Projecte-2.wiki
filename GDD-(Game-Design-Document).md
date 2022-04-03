@@ -345,9 +345,9 @@ For now items will act as buffs or different kinds of consumables for our charac
 
 * Arcane spell: Item that applies arcane magic to a weapon. Can be unequiped.
 
-* Dragon Breath bullets: Item that applies fire damage to a weapon. Can be unequiped.
+* Dragon Breath bullets: Item that applies fire damage to a weapon (-8hp per turn). Can be unequiped. Fire effect appears randomly, lasts 3 turns
 
-* Arsenic flask: Item that applies poison to a weapon. Can be unequiped.
+* Arsenic flask: Item that applies poison to a weapon (-2 hp per turn). Can be unequiped. Poison effect appear randomly, lasts 6 turns.
 
 * Vampire Curse: Item that applies blood magic to a weapon. Every time the soldier makes a basic attack he will loose 5% of his/her health. Cannot be 
   unequiped by normal means, a sacred fountain is necessary. 
@@ -373,7 +373,7 @@ Example: In the beggining of the castle stage there will be an npc that will ask
 
 The castle will have a quest to progress based on locked doors and traps. The player will have to investigate the three main paths in order to start ptrogressing. The left path should be the first to be visited, it will have traps and the trap switch in the end. As long as a secret room protected by some monsters. After the traps are disabled and the key to F1 right is found, the player will have to proceed to the right room in first floor. There, they will face some enemies and get the key to the library, the left room in the main hall. There, they will fight the boss of the area, that has the key to exit the level. There will be three different special rooms with treasures, two of them are discovered by exploring and the tgird one by completeng the side quest explained below.
 
-Important Side Quest: there will be a special quest where we will find the french soldier before a hard fight, he will ask us to join the party, if we say yes we will have to leave one soldier and replace it with the french soldier (the one removed won't be lost). He is a very strong character but has a catch, he will be stealing resources (money) from us. If the player sees that something is wrong with him, there will be a point where he will ask the player to go on different paths to avoid traps, if we go on a different direction than the one he asked, we will find him and a secret room with treasures and the gold he stole. We can spare him and take some of the treasures or we can kill him and take all of the treasure. If we don't find him and the stuff he stole, the player won't be able to take it back unless the loop restarts time again. 
+Important Side Quest: Before we meet with the npc, there will be a scripted first death, were we will lose one soldier (the arditti), to make space for the new soldier that can enter the party if we accept his questline. there will be a special quest where we will find the french soldier before a hard fight, he will ask us to join the party, if we say yes we will have to leave one soldier and replace it with the french soldier (the one removed won't be lost). He is a very strong character but has a catch, he will be stealing resources (money) from us. If the player sees that something is wrong with him, there will be a point where he will ask the player to go on different paths to avoid traps, if we go on a different direction than the one he asked, we will find him and a secret room with treasures and the gold he stole. We can spare him and take some of the treasures or we can kill him and take all of the treasure. If we don't find him and the stuff he stole, the player won't be able to take it back unless the loop restarts time again. 
 
 Puzzles are very simple,  just traps with buttons on a secret spot that we will have to find. 
 

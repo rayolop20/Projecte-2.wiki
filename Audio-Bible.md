@@ -59,6 +59,19 @@ All music tracks of the game will play on loop.
 ### Dynamic Range
 The background music will be reproduced in a scale of 0 to 10.
 
+### Names and situation of the songs used
+
+MainTitle for the Main Title
+
+music_8_bit_adventure - In the dungeon
+
+music_fast_boss_time - Combat
+
+music_retro_forest- logo transition
+
+music_super_slow_retro_platforming - boss fight
+
+
 ## Sound Effects
 
 ### Ambience

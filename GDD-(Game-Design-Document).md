@@ -215,7 +215,8 @@ Being resistant means -50% damage dealt by our characters.
 
    * Special Skills
 
-   * Rise Soldiers!: He can revive undead soldiers to help him. They'll deal 50% more damage after being revived for two rounds.
+   * Rise Soldiers!: He can revive undead soldiers to help him. They'll deal 60% more damage after being revived for two rounds. It depends on how he 
+     makes the qte
 
 
 ### **Countess**

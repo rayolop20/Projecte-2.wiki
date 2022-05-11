@@ -145,7 +145,7 @@ Being resistant means -50% damage dealt by our characters.
 
 ### **Zombie**
 
-  * The most basic enemy. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemie.
+  * The most basic enemy. One at a time is no menace, but if a group sorround the team, the situatiion might become very different. They tend to be controled by a great enemy.
 
    * 60 Health
    * 10 damage
